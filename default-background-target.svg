@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="첨부 형태의 국궁 과녁판 세 개 기본 배경">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8ebf3"/><stop offset=".7" stop-color="#f4f0df"/><stop offset="1" stop-color="#b8ca9b"/></linearGradient><g id="board"><rect width="220" height="293" fill="#fff" stroke="#292929" stroke-width="4"/><rect x="25" y="25" width="170" height="65" fill="#050505"/><rect x="25" y="110" width="170" height="145" fill="#050505"/><circle cx="110" cy="182" r="52" fill="#f0180c"/></g></defs>
+<rect width="1200" height="800" fill="url(#sky)"/><path d="M0 620 Q240 545 470 605 T920 590 T1200 605V800H0Z" fill="#a8c18c" fill-opacity=".7"/><path d="M0 700 Q260 650 540 688 T1200 680V800H0Z" fill="#8fac77" fill-opacity=".5"/>
+<!-- 뒤로 15도 누운 과녁판의 정면 투영: 가로 폭은 유지하고 세로 높이를 cos(15°)로 축소하며 바닥은 고정 -->
+<g transform="translate(554 500) scale(0.4125)"><g transform="translate(0 293) scale(1 0.9659258) translate(0 -293)"><use href="#board"/></g></g>
+</svg>

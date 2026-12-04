@@ -1,0 +1,9 @@
+{
+  "version": "5.53",
+  "provider": "open-meteo",
+  "live": true,
+  "httpStatus": 200,
+  "pass": true,
+  "weatherTime": "2026-12-01T10:30",
+  "error": null
+}

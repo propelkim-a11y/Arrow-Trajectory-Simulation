@@ -1,0 +1,52 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "tests": [
+    {
+      "name": "키 미설정 상태 공개",
+      "pass": true
+    },
+    {
+      "name": "기상청 키 미설정은 외부 요청 없이 503",
+      "pass": true
+    },
+    {
+      "name": "알 수 없는 출처 거부",
+      "pass": true
+    },
+    {
+      "name": "빈 좌표와 범위 밖 좌표 거부",
+      "pass": true
+    },
+    {
+      "name": "JSON 없는 날씨 POST와 설정 API POST 거부",
+      "pass": true
+    },
+    {
+      "name": "기존 기본 Open-Meteo 호환",
+      "pass": true
+    },
+    {
+      "name": "공개 설정은 Google 키와 KMA 설정 여부만 반환",
+      "pass": true
+    },
+    {
+      "name": "KMA 단기예보 변환 및 서버 환경변수만 사용",
+      "pass": true
+    },
+    {
+      "name": "외부 인증 오류 본문과 키 비노출",
+      "pass": true
+    },
+    {
+      "name": "기상청 지원 격자 밖 좌표 거부",
+      "pass": true
+    },
+    {
+      "name": "외부 서버 실패는 안전한 오류로 반환",
+      "pass": true
+    }
+  ],
+  "liveKmaAuthentication": false,
+  "externalResponses": "mocked; HTTP routing real"
+}

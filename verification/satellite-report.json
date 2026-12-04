@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "review fixes/satellite",
+      "sameRangeCameraRestore": true,
+      "toggleRedraw": true
+    },
+    {
+      "name": "dynamic satellite mock",
+      "gpsTwoAnchor": true,
+      "autoRotation": true,
+      "lockedCameraUnchanged": true,
+      "pinCameraUnchanged": true,
+      "gpsPhysicsIndependent": true,
+      "profileCameraSaved": true,
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "flight": true
+    }
+  ],
+  "errors": [],
+  "maxError": 0.06453914971403378,
+  "pass": true
+}

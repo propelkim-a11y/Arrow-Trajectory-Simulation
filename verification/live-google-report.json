@@ -1,0 +1,35 @@
+{
+  "environment": "localhost headless Chromium; desktop and 430px viewport",
+  "state": {
+    "map": true,
+    "visible": true,
+    "sourceSize": 1811,
+    "nativeLogoCount": 1,
+    "errorText": "",
+    "bodyError": false
+  },
+  "checks": {
+    "liveGpsRegistration": true,
+    "targetAboveArcher": true,
+    "pinMoveKeepsCamera": true,
+    "gpsLeavesPhysicsUnchanged": true,
+    "zoomRange": [
+      0.25,
+      8
+    ],
+    "pan": true,
+    "areaAndViewportResize": true,
+    "flightFollow": true,
+    "nativeSourceAnchorStable": true
+  },
+  "maxMathError": 3.0926163410039053e-12,
+  "maxDomError": 0.26330191944272924,
+  "maxSourceChange": 0,
+  "tileResponseCount": 64,
+  "tileStatusCounts": {
+    "200": 64
+  },
+  "messages": [],
+  "errors": [],
+  "tilesVerified": true
+}

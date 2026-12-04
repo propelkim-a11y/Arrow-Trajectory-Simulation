@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: official Lambert reference point and guide example
+ok 1 - official Lambert reference point and guide example
+  ---
+  duration_ms: 3.196428
+  type: 'test'
+  ...
+# Subtest: common South Korea grids: Busan and Jeju
+ok 2 - common South Korea grids: Busan and Jeju
+  ---
+  duration_ms: 0.33252
+  type: 'test'
+  ...
+# Subtest: out-of-area and invalid inputs do not create a KMA request
+ok 3 - out-of-area and invalid inputs do not create a KMA request
+  ---
+  duration_ms: 1.742111
+  type: 'test'
+  ...
+# Subtest: all daily base slots switch exactly after 20-minute grace
+ok 4 - all daily base slots switch exactly after 20-minute grace
+  ---
+  duration_ms: 1.043033
+  type: 'test'
+  ...
+# Subtest: KST day/month/year rollover and leap day
+ok 5 - KST day/month/year rollover and leap day
+  ---
+  duration_ms: 0.311031
+  type: 'test'
+  ...
+# Subtest: KST base time is independent of process TZ
+ok 6 - KST base time is independent of process TZ
+  ---
+  duration_ms: 156.97789
+  type: 'test'
+  ...
+# Subtest: invalid Date and invalid forecast date/time rejected
+ok 7 - invalid Date and invalid forecast date/time rejected
+  ---
+  duration_ms: 0.620197
+  type: 'test'
+  ...
+# Subtest: missing values and sentinel values never coerce into calm wind
+ok 8 - missing values and sentinel values never coerce into calm wind
+  ---
+  duration_ms: 0.806273
+  type: 'test'
+  ...
+# Subtest: category-specific ranges are checked
+ok 9 - category-specific ranges are checked
+  ---
+  duration_ms: 0.594856
+  type: 'test'
+  ...
+# Subtest: emitted contract includes same-hour metrics, no pressure, model attribution
+ok 10 - emitted contract includes same-hour metrics, no pressure, model attribution
+  ---
+  duration_ms: 1.881191
+  type: 'test'
+  ...
+# Subtest: closest complete hour selected from unsorted rows, with future tie-break
+ok 11 - closest complete hour selected from unsorted rows, with future tie-break
+  ---
+  duration_ms: 0.920774
+  type: 'test'
+  ...
+# Subtest: midnight forecast dates compare using real KST timestamps
+ok 12 - midnight forecast dates compare using real KST timestamps
+  ---
+  duration_ms: 0.264542
+  type: 'test'
+  ...
+# Subtest: required weather categories from different hours are never mixed
+ok 13 - required weather categories from different hours are never mixed
+  ---
+  duration_ms: 0.356203
+  type: 'test'
+  ...
+# Subtest: invalid or missing mandatory fields yield no-data, not a partial current object
+ok 14 - invalid or missing mandatory fields yield no-data, not a partial current object
+  ---
+  duration_ms: 1.397088
+  type: 'test'
+  ...
+# Subtest: POP is nullable and never borrowed from another forecast hour
+ok 15 - POP is nullable and never borrowed from another forecast hour
+  ---
+  duration_ms: 0.620094
+  type: 'test'
+  ...
+# Subtest: calm wind and dry weather remain numeric zero
+ok 16 - calm wind and dry weather remain numeric zero
+  ---
+  duration_ms: 0.195511
+  type: 'test'
+  ...
+# Subtest: far future/stale data, wrong grid, wrong issuance and invalid timestamp are rejected
+ok 17 - far future/stale data, wrong grid, wrong issuance and invalid timestamp are rejected
+  ---
+  duration_ms: 0.344395
+  type: 'test'
+  ...
+# Subtest: duplicate category conflicts are rejected
+ok 18 - duplicate category conflicts are rejected
+  ---
+  duration_ms: 0.284592
+  type: 'test'
+  ...
+# Subtest: success code zero number/string accepted, unknown/missing headers rejected safely
+ok 19 - success code zero number/string accepted, unknown/missing headers rejected safely
+  ---
+  duration_ms: 2.322086
+  type: 'test'
+  ...
+# Subtest: missing key fails without invoking fetch; default env key is used only server-side
+ok 20 - missing key fails without invoking fetch; default env key is used only server-side
+  ---
+  duration_ms: 1.491796
+  type: 'test'
+  ...
+# Subtest: normal path makes exactly one HTTPS APIhub JSON request and encodes authKey
+ok 21 - normal path makes exactly one HTTPS APIhub JSON request and encodes authKey
+  ---
+  duration_ms: 0.887258
+  type: 'test'
+  ...
+# Subtest: transient HTTP 503 retries the same issuance once
+ok 22 - transient HTTP 503 retries the same issuance once
+  ---
+  duration_ms: 1.061451
+  type: 'test'
+  ...
+# Subtest: no-data service result retries previous-day 23:00 at early KST boundary
+ok 23 - no-data service result retries previous-day 23:00 at early KST boundary
+  ---
+  duration_ms: 0.77858
+  type: 'test'
+  ...
+# Subtest: empty and incomplete data trigger only one fallback
+ok 24 - empty and incomplete data trigger only one fallback
+  ---
+  duration_ms: 1.168555
+  type: 'test'
+  ...
+# Subtest: HTTP auth errors do not retry or expose upstream body/URL
+ok 25 - HTTP auth errors do not retry or expose upstream body/URL
+  ---
+  duration_ms: 0.797185
+  type: 'test'
+  ...
+# Subtest: service auth errors, JSON gateway error and quotas do not retry
+ok 26 - service auth errors, JSON gateway error and quotas do not retry
+  ---
+  duration_ms: 2.127207
+  type: 'test'
+  ...
+# Subtest: XML gateway authentication errors are classified without retaining raw text
+ok 27 - XML gateway authentication errors are classified without retaining raw text
+  ---
+  duration_ms: 0.706218
+  type: 'test'
+  ...
+# Subtest: network exception and malformed JSON are sanitized and retry at most once
+ok 28 - network exception and malformed JSON are sanitized and retry at most once
+  ---
+  duration_ms: 1.090638
+  type: 'test'
+  ...
+# Subtest: redirect responses never follow authKey to another host
+ok 29 - redirect responses never follow authKey to another host
+  ---
+  duration_ms: 0.521204
+  type: 'test'
+  ...
+# Subtest: fetch + response body and fallback share a bounded total timeout even ignoring AbortSignal
+ok 30 - fetch + response body and fallback share a bounded total timeout even ignoring AbortSignal
+  ---
+  duration_ms: 20016.410228
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20316.296334

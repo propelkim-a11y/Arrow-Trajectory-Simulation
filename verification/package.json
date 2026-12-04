@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "화살시뮬 배경 좌표 회귀 검사",
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "tests": [
+    {
+      "name": "기본 출처 Open-Meteo",
+      "pass": true
+    },
+    {
+      "name": "출처 선택 저장 및 재시작 복원",
+      "pass": true
+    },
+    {
+      "name": "결측값은 0으로 바꾸지 않음",
+      "pass": true
+    },
+    {
+      "name": "기압 결측 시 공기밀도 계산 차단",
+      "pass": true
+    },
+    {
+      "name": "강수확률 결측 유지 및 0% 보존",
+      "pass": true
+    },
+    {
+      "name": "필수 값 결측 응답 거부",
+      "pass": true
+    },
+    {
+      "name": "출처별 캐시 격리 및 기존 Open-Meteo 캐시 호환",
+      "pass": true
+    },
+    {
+      "name": "KMA 기압 미제공 시 탄도 공기밀도 입력 보존",
+      "pass": true
+    },
+    {
+      "name": "기상청 키 미설정 안내와 같은 출처의 캐시 유지",
+      "pass": true
+    },
+    {
+      "name": "출처 변경 중 늦은 응답 차단",
+      "pass": true
+    },
+    {
+      "name": "선택 활터만 요청하고 프록시/캐시 우회 파라미터 사용",
+      "pass": true
+    },
+    {
+      "name": "활터 변경 중 이전 활터 응답 차단",
+      "pass": true
+    },
+    {
+      "name": "현재 위치에도 선택 출처 적용, 결측 강수확률은 - 표시",
+      "pass": true
+    },
+    {
+      "name": "위치 권한 응답 대기 중 출처 변경도 차단",
+      "pass": true
+    },
+    {
+      "name": "Vercel 공용 지도 키 적용 및 개인 입력 우선",
+      "pass": true
+    },
+    {
+      "name": "설정 조회 일시 실패 후 재시도",
+      "pass": true
+    },
+    {
+      "name": "새 출처 실패 시 기존 탄도값 유지와 출처 안내, 풍속 입력은 보임",
+      "pass": true
+    },
+    {
+      "name": "요청 대기 중 수동 변경한 바람·공기밀도 보존",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
