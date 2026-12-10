@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="측면도 기본 배경">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6edf5"/><stop offset=".7" stop-color="#f5f0df"/><stop offset="1" stop-color="#b8ca99"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><path d="M0 535 Q250 435 520 520 T1030 475 T1600 505V900H0Z" fill="#a8c18c" fill-opacity=".82"/><path d="M0 680 Q380 605 720 660 T1600 630V900H0Z" fill="#8daa73" fill-opacity=".58"/><path d="M0 765 Q420 705 800 750 T1600 720V900H0Z" fill="#789c67" fill-opacity=".28"/><path d="M70 640H1530" stroke="#6f8051" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+<g fill="#52634b" opacity=".68"><path d="M180 640l-48-150h96zM270 640l-38-120h76zM1330 640l-52-165h104zM1460 640l-42-130h84z"/></g>
+</svg>

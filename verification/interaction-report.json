@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "name": "mobile pinch/target",
+      "zoom": 2.999999694824219,
+      "error": 0.000018495261667712415,
+      "rectTop": 52
+    },
+    {
+      "name": "mobile pinch/side",
+      "zoom": 3.0000006103517487,
+      "error": 0.000018683145173710707,
+      "rectTop": 52
+    },
+    {
+      "name": "mobile pinch/top",
+      "zoom": 3.0000006103517487,
+      "error": 0.000018683145182995675,
+      "rectTop": 52
+    },
+    {
+      "name": "mobile pinch/front",
+      "zoom": 3.0000006103517487,
+      "error": 0.000018683145182995675,
+      "rectTop": 52
+    },
+    {
+      "name": "upload async view isolation",
+      "pass": true
+    },
+    {
+      "name": "single backup restore",
+      "frontImage": true,
+      "registration": true,
+      "screen": true
+    },
+    {
+      "name": "all backup restore",
+      "frontImage": true,
+      "registration": true
+    },
+    {
+      "name": "unsaved last state versus explicit saved profile",
+      "restartDraft": true,
+      "savedProfileUnchanged": true
+    },
+    {
+      "name": "upload range-switch race",
+      "staleUploadDiscarded": true
+    },
+    {
+      "name": "quota rollback",
+      "saved": false,
+      "previousProfileAndPhotosIntact": true
+    },
+    {
+      "name": "latest screen snapshot beats old draft",
+      "zoomPanRestored": true
+    },
+    {
+      "name": "manual rotation retained during two-point registration",
+      "degrees": -7
+    },
+    {
+      "name": "API await range-switch race",
+      "usesLatestRange": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

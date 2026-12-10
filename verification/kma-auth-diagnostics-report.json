@@ -1,0 +1,129 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "count": 28,
+  "passed": 28,
+  "mode": "Node standard libraries; mocked upstream fetch + real loopback HTTP + extracted VM client",
+  "liveKmaAuthentication": false,
+  "tests": [
+    {
+      "name": "01 module: header authentication codes retain compatible error.code and safe codes",
+      "pass": true
+    },
+    {
+      "name": "02 module: top-level code and nested result.status JSON are recognized",
+      "pass": true
+    },
+    {
+      "name": "03 module: HTTP 403 plus KMA 32 is authenticated once with numeric diagnostics",
+      "pass": true
+    },
+    {
+      "name": "04 module: HTTP 401/403 bodies preserve safe diagnostic codes 20/30/31/32/22",
+      "pass": true
+    },
+    {
+      "name": "05 module: HTTP 200 nested status 401 is a single authentication failure",
+      "pass": true
+    },
+    {
+      "name": "06 module: HTTP 200 XML numeric code 32 retains safe status and code",
+      "pass": true
+    },
+    {
+      "name": "07 module: service code 22 remains kma_upstream_error and retains HTTP 200",
+      "pass": true
+    },
+    {
+      "name": "08 module: HTML HTTP 403 remains authentication error without raw body",
+      "pass": true
+    },
+    {
+      "name": "09 module: body-read exceptions preserve original HTTP authentication failure",
+      "pass": true
+    },
+    {
+      "name": "10 module: non-JSON and unknown or normal codes cannot replace HTTP auth errors",
+      "pass": true
+    },
+    {
+      "name": "11 module: HTTP 302 is requested with manual redirect and is not followed",
+      "pass": true
+    },
+    {
+      "name": "12 module: thrown network URL/message/cause are sanitized on both attempts",
+      "pass": true
+    },
+    {
+      "name": "13 HTTP API: GET ignores query credentials and returns only auth/status/code",
+      "pass": true
+    },
+    {
+      "name": "14 HTTP API: HTTP 200 header service error exports upstreamStatus 200",
+      "pass": true
+    },
+    {
+      "name": "15 HTTP API: HTTP 200 nested result.status 401 is safely diagnosed",
+      "pass": true
+    },
+    {
+      "name": "16 HTTP API: HTML 403 exports safe status without raw body or invented code",
+      "pass": true
+    },
+    {
+      "name": "17 HTTP API: personal POST wins over query/public key and never auto-falls-back",
+      "pass": true
+    },
+    {
+      "name": "18 HTTP API: query-only key cannot substitute a missing public environment key",
+      "pass": true
+    },
+    {
+      "name": "19 HTTP API: complete safe result-code allowlist and integer status bounds pass through",
+      "pass": true
+    },
+    {
+      "name": "20 HTTP API: arbitrary metadata and success 00 are filtered instead of exposed",
+      "pass": true
+    },
+    {
+      "name": "21 VM client: POST sets personal source, whitelists 403/32 and does not retry",
+      "pass": true
+    },
+    {
+      "name": "22 VM client: KMA GET sets server source and preserves safe 401/31",
+      "pass": true
+    },
+    {
+      "name": "23 VM client: metadata allowlist rejects arbitrary strings/numbers and success 00",
+      "pass": true
+    },
+    {
+      "name": "24 VM UI: codes 20/30/31 distinguish access denied, unregistered, expired key",
+      "pass": true
+    },
+    {
+      "name": "25 VM UI: code 32 explains unregistered Vercel server IP rather than mobile IP",
+      "pass": true
+    },
+    {
+      "name": "26 VM UI: code 22 clearly explains call quota and public-key diagnostics",
+      "pass": true
+    },
+    {
+      "name": "27 VM UI: 401/403 without code stays uncertain and old-server errors remain useful",
+      "pass": true
+    },
+    {
+      "name": "28 VM UI: direct hostile metadata is not printed and all captured logs are safe",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "실제 기상청 인증 미확인: 모든 키는 가짜이며 외부 기상청 API를 호출하지 않았습니다.",
+    "로컬 HTTP 라우팅은 실제 수행하지만 상류 응답과 예외는 mock입니다.",
+    "UI 오류 함수와 WeatherServices를 VM에서 실행했으며 브라우저 DOM·실기기·실제 Vercel IP 등록 상태는 검사하지 않았습니다.",
+    "인증·메타데이터 계약 검사이며 실제 네트워크 지연과 총 타임아웃 길이는 측정하지 않았습니다.",
+    "보고서는 이 스크립트의 최신 실행 결과이며 실제 계정의 인증 거부 원인이나 해결 여부를 확인한 결과가 아닙니다."
+  ]
+}

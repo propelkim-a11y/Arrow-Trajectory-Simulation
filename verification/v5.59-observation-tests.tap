@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: 공용 GET actual은 4.1 공식 경로 한 곳과 서버 키만 사용
+ok 1 - 공용 GET actual은 4.1 공식 경로 한 곳과 서버 키만 사용
+  ---
+  duration_ms: 5.727337
+  type: 'test'
+  ...
+# Subtest: 개인 POST actual은 공용 키보다 개인 키 우선 및 응답 비노출
+ok 2 - 개인 POST actual은 공용 키보다 개인 키 우선 및 응답 비노출
+  ---
+  duration_ms: 1.759785
+  type: 'test'
+  ...
+# Subtest: 잘못된 명시 mode는 예보로 전환하지 않고 외부 요청 없이 거부
+ok 3 - 잘못된 명시 mode는 예보로 전환하지 않고 외부 요청 없이 거부
+  ---
+  duration_ms: 0.375533
+  type: 'test'
+  ...
+# Subtest: 실황 인증 거부는 안전한 숫자 코드만 반환하고 예보/공용 키로 대체하지 않음
+ok 4 - 실황 인증 거부는 안전한 숫자 코드만 반환하고 예보/공용 키로 대체하지 않음
+  ---
+  duration_ms: 3.146519
+  type: 'test'
+  ...
+# Subtest: bundle 호환 요청은 예보 실패에도 정상 실제 관측 바람 반환
+ok 5 - bundle 호환 요청은 예보 실패에도 정상 실제 관측 바람 반환
+  ---
+  duration_ms: 2.603304
+  type: 'test'
+  ...
+# Subtest: 초기 요청은 bundle/예보 아닌 actual만 요청하여 먼저 적용
+ok 6 - 초기 요청은 bundle/예보 아닌 actual만 요청하여 먼저 적용
+  ---
+  duration_ms: 9.57001
+  type: 'test'
+  ...
+# Subtest: 새로고침 click wrapper와 이벤트 객체 입력은 actual을 보장
+ok 7 - 새로고침 click wrapper와 이벤트 객체 입력은 actual을 보장
+  ---
+  duration_ms: 2.220435
+  type: 'test'
+  ...
+# Subtest: 개인 키 실제 POST 본문에 actual 모드를 전달하고 URL에 키 미포함
+ok 8 - 개인 키 실제 POST 본문에 actual 모드를 전달하고 URL에 키 미포함
+  ---
+  duration_ms: 2.009271
+  type: 'test'
+  ...
+# Subtest: 예약 조회 대기 및 실패 중 이전 표시·바람 입력·출처 보존
+ok 9 - 예약 조회 대기 및 실패 중 이전 표시·바람 입력·출처 보존
+  ---
+  duration_ms: 4.998709
+  type: 'test'
+  ...
+# Subtest: 예보 성공은 실제 바람·실황 출처·자료시각을 바꾸지 않음
+ok 10 - 예보 성공은 실제 바람·실황 출처·자료시각을 바꾸지 않음
+  ---
+  duration_ms: 2.22305
+  type: 'test'
+  ...
+# Subtest: 실황 실패 후 보조 예보 성공으로 실황 지연 안내를 숨기지 않음
+ok 11 - 실황 실패 후 보조 예보 성공으로 실황 지연 안내를 숨기지 않음
+  ---
+  duration_ms: 2.250259
+  type: 'test'
+  ...
+# Subtest: 불완전 실황 normalize 실패는 state/cache를 오염시키지 않음
+ok 12 - 불완전 실황 normalize 실패는 state/cache를 오염시키지 않음
+  ---
+  duration_ms: 2.260904
+  type: 'test'
+  ...
+# Subtest: 예보 요청이 뒤에 시작해도 앞선 정상 실황 응답을 폐기하지 않음
+ok 13 - 예보 요청이 뒤에 시작해도 앞선 정상 실황 응답을 폐기하지 않음
+  ---
+  duration_ms: 2.222626
+  type: 'test'
+  ...
+# Subtest: 같은 활터·키·서비스 중복 클릭은 한 요청으로 합침
+ok 14 - 같은 활터·키·서비스 중복 클릭은 한 요청으로 합침
+  ---
+  duration_ms: 2.429043
+  type: 'test'
+  ...
+# Subtest: KMA→Open-Meteo→KMA 복귀는 오래된 세대의 요청을 공유하지 않음
+ok 15 - KMA→Open-Meteo→KMA 복귀는 오래된 세대의 요청을 공유하지 않음
+  ---
+  duration_ms: 4.297084
+  type: 'test'
+  ...
+# Subtest: 첫 실황 실패 후에도 10분 자동 재조회 기한 유지
+ok 16 - 첫 실황 실패 후에도 10분 자동 재조회 기한 유지
+  ---
+  duration_ms: 1.956008
+  type: 'test'
+  ...
+# Subtest: localStorage 차단에서도 메모리 이전 화면과 바람은 유지
+ok 17 - localStorage 차단에서도 메모리 이전 화면과 바람은 유지
+  ---
+  duration_ms: 2.382189
+  type: 'test'
+  ...
+# Subtest: 조회 대기 중 수동으로 변경한 바람값을 덮어쓰지 않음
+ok 18 - 조회 대기 중 수동으로 변경한 바람값을 덮어쓰지 않음
+  ---
+  duration_ms: 1.986658
+  type: 'test'
+  ...
+# Subtest: 무풍 0°를 북풍으로 오인하지 않고 무풍 표시
+ok 19 - 무풍 0°를 북풍으로 오인하지 않고 무풍 표시
+  ---
+  duration_ms: 1.699182
+  type: 'test'
+  ...
+# Subtest: 30분 넘은 실황은 조회 성공 후에도 자료 경과 안내
+ok 20 - 30분 넘은 실황은 조회 성공 후에도 자료 경과 안내
+  ---
+  duration_ms: 2.006168
+  type: 'test'
+  ...
+# Subtest: 한국시각 parser는 무offset·Z·+09:00 같은 시각을 표시
+ok 21 - 한국시각 parser는 무offset·Z·+09:00 같은 시각을 표시
+  ---
+  duration_ms: 1.570157
+  type: 'test'
+  ...
+# Subtest: 기상 풍향을 과녁방위 기준 바람 이동 성분으로 변환
+ok 22 - 기상 풍향을 과녁방위 기준 바람 이동 성분으로 변환
+  ---
+  duration_ms: 1.417337
+  type: 'test'
+  ...
+# Subtest: 자동 스케줄러는 동시 기한에서도 actual 우선, 서비스 직렬 처리
+ok 23 - 자동 스케줄러는 동시 기한에서도 actual 우선, 서비스 직렬 처리
+  ---
+  duration_ms: 1.948211
+  type: 'test'
+  ...
+# Subtest: stop/start 중 실행하던 callback 완료 후 타이머 부활/중복 없음
+ok 24 - stop/start 중 실행하던 callback 완료 후 타이머 부활/중복 없음
+  ---
+  duration_ms: 1.389199
+  type: 'test'
+  ...
+# Subtest: 백그라운드/오프라인에서 멈추고 복귀 시 지난 actual 기한 우선 조회
+ok 25 - 백그라운드/오프라인에서 멈추고 복귀 시 지난 actual 기한 우선 조회
+  ---
+  duration_ms: 1.484919
+  type: 'test'
+  ...
+# Subtest: 01 all three requests use official VilageFcstInfoService_2.0 operations and safe GET options
+ok 26 - 01 all three requests use official VilageFcstInfoService_2.0 operations and safe GET options
+  ---
+  duration_ms: 66.775689
+  type: 'test'
+  ...
+# Subtest: 02 actual issuance subtracts ten minutes and floors at every KST ten-minute boundary
+ok 27 - 02 actual issuance subtracts ten minutes and floors at every KST ten-minute boundary
+  ---
+  duration_ms: 0.598688
+  type: 'test'
+  ...
+# Subtest: 03 actual KST midnight, year and leap-day rollover retain ten-minute timestamps
+ok 28 - 03 actual KST midnight, year and leap-day rollover retain ten-minute timestamps
+  ---
+  duration_ms: 0.265909
+  type: 'test'
+  ...
+# Subtest: 04 ultra hh30 publication switches at hh45, not hh30, including KST midnight
+ok 29 - 04 ultra hh30 publication switches at hh45, not hh30, including KST midnight
+  ---
+  duration_ms: 0.29745
+  type: 'test'
+  ...
+# Subtest: 05 invalid service, key, date and coordinates are rejected before fetch
+ok 30 - 05 invalid service, key, date and coordinates are rejected before fetch
+  ---
+  duration_ms: 3.21347
+  type: 'test'
+  ...
+# Subtest: 06 actual current and wind provenance refer to the same observation timestamp
+ok 31 - 06 actual current and wind provenance refer to the same observation timestamp
+  ---
+  duration_ms: 1.199972
+  type: 'test'
+  ...
+# Subtest: 07 calm wind speed and north wind direction preserve numeric zero
+ok 32 - 07 calm wind speed and north wind direction preserve numeric zero
+  ---
+  duration_ms: 1.606194
+  type: 'test'
+  ...
+# Subtest: 08 wind direction cannot be borrowed from another observation time
+ok 33 - 08 wind direction cannot be borrowed from another observation time
+  ---
+  duration_ms: 2.097424
+  type: 'test'
+  ...
+# Subtest: 09 every actual mandatory category is required; forecast TMP cannot replace observed T1H
+ok 34 - 09 every actual mandatory category is required; forecast TMP cannot replace observed T1H
+  ---
+  duration_ms: 8.806114
+  type: 'test'
+  ...
+# Subtest: 10 empty, nonnumeric and sentinel observation values are never treated as zero
+ok 35 - 10 empty, nonnumeric and sentinel observation values are never treated as zero
+  ---
+  duration_ms: 12.571171
+  type: 'test'
+  ...
+# Subtest: 11 category ranges reject impossible observations and accept decimal/north limits
+ok 36 - 11 category ranges reject impossible observations and accept decimal/north limits
+  ---
+  duration_ms: 6.712476
+  type: 'test'
+  ...
+# Subtest: 12 conflicting duplicates remain invalid even after a third duplicate repeats a valid value
+ok 37 - 12 conflicting duplicates remain invalid even after a third duplicate repeats a valid value
+  ---
+  duration_ms: 3.276461
+  type: 'test'
+  ...
+# Subtest: 13 identical duplicate observations are accepted without changing current
+ok 38 - 13 identical duplicate observations are accepted without changing current
+  ---
+  duration_ms: 0.613822
+  type: 'test'
+  ...
+# Subtest: 14 wrong grid or issuance metadata cannot complete the requested actual group
+ok 39 - 14 wrong grid or issuance metadata cannot complete the requested actual group
+  ---
+  duration_ms: 5.070103
+  type: 'test'
+  ...
+# Subtest: 15 observations older than 90 minutes, future observations and invalid calendar timestamps are excluded
+ok 40 - 15 observations older than 90 minutes, future observations and invalid calendar timestamps are excluded
+  ---
+  duration_ms: 0.435284
+  type: 'test'
+  ...
+# Subtest: 16 ten-minute no-data retries once at same-day whole hour and reports fallback source time
+ok 41 - 16 ten-minute no-data retries once at same-day whole hour and reports fallback source time
+  ---
+  duration_ms: 0.915448
+  type: 'test'
+  ...
+# Subtest: 17 already-whole-hour no-data retries previous whole hour including previous KST date
+ok 42 - 17 already-whole-hour no-data retries previous whole hour including previous KST date
+  ---
+  duration_ms: 0.766573
+  type: 'test'
+  ...
+# Subtest: 18 empty observations and explicit no-data terminate after exactly two actual requests
+ok 43 - 18 empty observations and explicit no-data terminate after exactly two actual requests
+  ---
+  duration_ms: 1.66995
+  type: 'test'
+  ...
+# Subtest: 19 transient HTTP 503 retries once without moving the observation issuance
+ok 44 - 19 transient HTTP 503 retries once without moving the observation issuance
+  ---
+  duration_ms: 1.186775
+  type: 'test'
+  ...
+# Subtest: 20 bundle succeeds with observed current when both forecasts fail
+ok 45 - 20 bundle succeeds with observed current when both forecasts fail
+  ---
+  duration_ms: 1.72205
+  type: 'test'
+  ...
+# Subtest: 21 bundle retains either healthy forecast when the other optional forecast fails
+ok 46 - 21 bundle retains either healthy forecast when the other optional forecast fails
+  ---
+  duration_ms: 1.843354
+  type: 'test'
+  ...
+# Subtest: 22 complete forecast winds cannot rescue failed or incomplete actual observations
+ok 47 - 22 complete forecast winds cannot rescue failed or incomplete actual observations
+  ---
+  duration_ms: 2.288925
+  type: 'test'
+  ...
+# Subtest: 23 extreme forecast wind differences never overwrite actual current or its wind provenance
+ok 48 - 23 extreme forecast wind differences never overwrite actual current or its wind provenance
+  ---
+  duration_ms: 2.305999
+  type: 'test'
+  ...
+# Subtest: 24 mergeHourly prefers actual next +1 through +6 ultra hours, then +7 village, preserving nullable fields
+ok 49 - 24 mergeHourly prefers actual next +1 through +6 ultra hours, then +7 village, preserving nullable fields
+  ---
+  duration_ms: 11.066424
+  type: 'test'
+  ...
+# Subtest: 25 HTTP 401/403 are non-retryable and preserve only safe allowed diagnostics
+ok 50 - 25 HTTP 401/403 are non-retryable and preserve only safe allowed diagnostics
+  ---
+  duration_ms: 1.858838
+  type: 'test'
+  ...
+# Subtest: 26 JSON gateway and XML auth/quota codes are classified safely without retrying
+ok 51 - 26 JSON gateway and XML auth/quota codes are classified safely without retrying
+  ---
+  duration_ms: 3.898376
+  type: 'test'
+  ...
+# Subtest: 27 redirects use manual mode, never read redirect body, never retry or forward credentials
+ok 52 - 27 redirects use manual mode, never read redirect body, never retry or forward credentials
+  ---
+  duration_ms: 1.533878
+  type: 'test'
+  ...
+# Subtest: 28 malformed JSON, network exceptions and unknown upstream codes are sanitized and bounded
+ok 53 - 28 malformed JSON, network exceptions and unknown upstream codes are sanitized and bounded
+  ---
+  duration_ms: 2.212694
+  type: 'test'
+  ...
+# Subtest: 29 short part timeout bounds both headers and body even when fetch ignores AbortSignal
+ok 54 - 29 short part timeout bounds both headers and body even when fetch ignores AbortSignal
+  ---
+  duration_ms: 72.771076
+  type: 'test'
+  ...
+# Subtest: 30 common request reader times out slow auth bodies without replacing confirmed HTTP auth error
+ok 55 - 30 common request reader times out slow auth bodies without replacing confirmed HTTP auth error
+  ---
+  duration_ms: 51.425209
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 401.790792

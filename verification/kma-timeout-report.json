@@ -1,0 +1,52 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "tests": [
+    {
+      "name": "서버10초·총22초·Vercel30초 예산 정렬",
+      "pass": true
+    },
+    {
+      "name": "HTTP400/401/403/404/429 본문이 멈춰도 확인한 오류 유지·추가 호출 없음",
+      "pass": true
+    },
+    {
+      "name": "첫 10초 초과 뒤 같은 발표본의 7초 정상 응답 성공, 상류2회 이내",
+      "pass": true
+    },
+    {
+      "name": "AbortSignal 무시 상류도 최대2회 이후 안전한 시간초과로 종료",
+      "pass": true
+    },
+    {
+      "name": "브라우저 KMA는 15초 정상 응답도 25초 예산 내 완료, 개인키 POST 유지",
+      "pass": true
+    },
+    {
+      "name": "서버의 KMA 시간초과는 브라우저에서 전체 재호출하지 않음",
+      "pass": true
+    },
+    {
+      "name": "KMA 일일 한도 등 502 오류도 브라우저 자동 재호출 없음",
+      "pass": true
+    },
+    {
+      "name": "브라우저25초 대기초과와 AbortSignal 전달을 별도 진단",
+      "pass": true
+    },
+    {
+      "name": "플랫폼 HTML504·404와 KMA JSON시간초과를 구분",
+      "pass": true
+    },
+    {
+      "name": "Open-Meteo는 기존12초·최대2회 정책 유지",
+      "pass": true
+    },
+    {
+      "name": "실제 HTTP 프록시는 KMA 시간초과를 504로 반환하고 키 비노출",
+      "pass": true
+    }
+  ],
+  "mode": "actual source + 20x scaled timers; local HTTP real",
+  "liveKmaAuthentication": false
+}

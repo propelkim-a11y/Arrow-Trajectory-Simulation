@@ -1,0 +1,5766 @@
+{
+  "source": "https://www.weather.go.kr/w/weather/land/aws-obs.do",
+  "retrieved": "2026-12-08",
+  "stations": [
+    {
+      "stn": 42,
+      "name": "군산오식도",
+      "latitude": 35.93681,
+      "longitude": 126.59737,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 43,
+      "name": "솔라시도",
+      "latitude": 34.71083,
+      "longitude": 126.41163,
+      "elevation": 1.0,
+      "type": "SA"
+    },
+    {
+      "stn": 44,
+      "name": "삼호",
+      "latitude": 34.74476,
+      "longitude": 126.4122,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 45,
+      "name": "하이",
+      "latitude": 34.918889,
+      "longitude": 128.118056,
+      "elevation": 15.0,
+      "type": "SA"
+    },
+    {
+      "stn": 90,
+      "name": "속초",
+      "latitude": 38.25085,
+      "longitude": 128.56473,
+      "elevation": 18.0,
+      "type": "SS"
+    },
+    {
+      "stn": 93,
+      "name": "북춘천",
+      "latitude": 37.94738,
+      "longitude": 127.75443,
+      "elevation": 96.0,
+      "type": "SS"
+    },
+    {
+      "stn": 95,
+      "name": "철원",
+      "latitude": 38.14787,
+      "longitude": 127.3042,
+      "elevation": 155.0,
+      "type": "SS"
+    },
+    {
+      "stn": 96,
+      "name": "독도",
+      "latitude": 37.23952,
+      "longitude": 131.86983,
+      "elevation": 99.0,
+      "type": "SS"
+    },
+    {
+      "stn": 98,
+      "name": "동두천",
+      "latitude": 37.90188,
+      "longitude": 127.0607,
+      "elevation": 116.0,
+      "type": "SS"
+    },
+    {
+      "stn": 99,
+      "name": "파주",
+      "latitude": 37.88589,
+      "longitude": 126.76648,
+      "elevation": 31.0,
+      "type": "SS"
+    },
+    {
+      "stn": 100,
+      "name": "대관령",
+      "latitude": 37.67713,
+      "longitude": 128.71834,
+      "elevation": 772.0,
+      "type": "SS"
+    },
+    {
+      "stn": 101,
+      "name": "춘천",
+      "latitude": 37.90262,
+      "longitude": 127.7357,
+      "elevation": 76.0,
+      "type": "SS"
+    },
+    {
+      "stn": 102,
+      "name": "백령도",
+      "latitude": 37.97396,
+      "longitude": 124.71237,
+      "elevation": 36.0,
+      "type": "SS"
+    },
+    {
+      "stn": 104,
+      "name": "북강릉",
+      "latitude": 37.80456,
+      "longitude": 128.85535,
+      "elevation": 75.0,
+      "type": "SS"
+    },
+    {
+      "stn": 105,
+      "name": "강릉",
+      "latitude": 37.75147,
+      "longitude": 128.89099,
+      "elevation": 27.0,
+      "type": "SS"
+    },
+    {
+      "stn": 106,
+      "name": "동해",
+      "latitude": 37.50709,
+      "longitude": 129.12433,
+      "elevation": 40.0,
+      "type": "SS"
+    },
+    {
+      "stn": 108,
+      "name": "서울",
+      "latitude": 37.57142,
+      "longitude": 126.9658,
+      "elevation": 86.0,
+      "type": "SS"
+    },
+    {
+      "stn": 112,
+      "name": "인천",
+      "latitude": 37.47772,
+      "longitude": 126.6249,
+      "elevation": 69.0,
+      "type": "SS"
+    },
+    {
+      "stn": 114,
+      "name": "원주",
+      "latitude": 37.33749,
+      "longitude": 127.94659,
+      "elevation": 150.0,
+      "type": "SS"
+    },
+    {
+      "stn": 115,
+      "name": "울릉도",
+      "latitude": 37.48129,
+      "longitude": 130.89863,
+      "elevation": 221.0,
+      "type": "SS"
+    },
+    {
+      "stn": 116,
+      "name": "관악(레) *",
+      "latitude": 37.44526,
+      "longitude": 126.96402,
+      "elevation": 625.0,
+      "type": "SA"
+    },
+    {
+      "stn": 119,
+      "name": "수원",
+      "latitude": 37.25746,
+      "longitude": 126.983,
+      "elevation": 40.0,
+      "type": "SS"
+    },
+    {
+      "stn": 121,
+      "name": "영월",
+      "latitude": 37.18126,
+      "longitude": 128.45743,
+      "elevation": 241.0,
+      "type": "SS"
+    },
+    {
+      "stn": 127,
+      "name": "충주",
+      "latitude": 36.97045,
+      "longitude": 127.9525,
+      "elevation": 115.0,
+      "type": "SS"
+    },
+    {
+      "stn": 129,
+      "name": "서산",
+      "latitude": 36.77658,
+      "longitude": 126.4939,
+      "elevation": 25.0,
+      "type": "SS"
+    },
+    {
+      "stn": 130,
+      "name": "울진",
+      "latitude": 36.99176,
+      "longitude": 129.41278,
+      "elevation": 49.0,
+      "type": "SS"
+    },
+    {
+      "stn": 131,
+      "name": "청주",
+      "latitude": 36.63924,
+      "longitude": 127.44066,
+      "elevation": 59.0,
+      "type": "SS"
+    },
+    {
+      "stn": 133,
+      "name": "대전",
+      "latitude": 36.37199,
+      "longitude": 127.3721,
+      "elevation": 68.0,
+      "type": "SS"
+    },
+    {
+      "stn": 135,
+      "name": "추풍령",
+      "latitude": 36.22025,
+      "longitude": 127.99458,
+      "elevation": 245.0,
+      "type": "SS"
+    },
+    {
+      "stn": 136,
+      "name": "안동",
+      "latitude": 36.57293,
+      "longitude": 128.70733,
+      "elevation": 141.0,
+      "type": "SS"
+    },
+    {
+      "stn": 137,
+      "name": "상주",
+      "latitude": 36.40837,
+      "longitude": 128.15741,
+      "elevation": 97.0,
+      "type": "SS"
+    },
+    {
+      "stn": 138,
+      "name": "포항",
+      "latitude": 36.03201,
+      "longitude": 129.38002,
+      "elevation": 4.0,
+      "type": "SS"
+    },
+    {
+      "stn": 140,
+      "name": "군산",
+      "latitude": 36.0053,
+      "longitude": 126.76135,
+      "elevation": 28.0,
+      "type": "SS"
+    },
+    {
+      "stn": 143,
+      "name": "대구",
+      "latitude": 35.87797,
+      "longitude": 128.65296,
+      "elevation": 54.0,
+      "type": "SS"
+    },
+    {
+      "stn": 146,
+      "name": "전주",
+      "latitude": 35.84092,
+      "longitude": 127.11718,
+      "elevation": 60.0,
+      "type": "SS"
+    },
+    {
+      "stn": 152,
+      "name": "울산",
+      "latitude": 35.58237,
+      "longitude": 129.33469,
+      "elevation": 81.0,
+      "type": "SS"
+    },
+    {
+      "stn": 155,
+      "name": "창원",
+      "latitude": 35.17019,
+      "longitude": 128.57282,
+      "elevation": 35.0,
+      "type": "SS"
+    },
+    {
+      "stn": 156,
+      "name": "광주",
+      "latitude": 35.17294,
+      "longitude": 126.89156,
+      "elevation": 70.0,
+      "type": "SS"
+    },
+    {
+      "stn": 159,
+      "name": "부산",
+      "latitude": 35.10468,
+      "longitude": 129.03203,
+      "elevation": 70.0,
+      "type": "SS"
+    },
+    {
+      "stn": 160,
+      "name": "부산(레)",
+      "latitude": 35.11885,
+      "longitude": 128.99993,
+      "elevation": 518.0,
+      "type": "SA"
+    },
+    {
+      "stn": 162,
+      "name": "통영",
+      "latitude": 34.84541,
+      "longitude": 128.43561,
+      "elevation": 31.0,
+      "type": "SS"
+    },
+    {
+      "stn": 165,
+      "name": "목포",
+      "latitude": 34.81732,
+      "longitude": 126.38151,
+      "elevation": 45.0,
+      "type": "SS"
+    },
+    {
+      "stn": 168,
+      "name": "여수",
+      "latitude": 34.73929,
+      "longitude": 127.74063,
+      "elevation": 66.0,
+      "type": "SS"
+    },
+    {
+      "stn": 169,
+      "name": "흑산도",
+      "latitude": 34.68719,
+      "longitude": 125.45105,
+      "elevation": 75.0,
+      "type": "SS"
+    },
+    {
+      "stn": 170,
+      "name": "완도",
+      "latitude": 34.3959,
+      "longitude": 126.70182,
+      "elevation": 35.0,
+      "type": "SS"
+    },
+    {
+      "stn": 172,
+      "name": "고창",
+      "latitude": 35.34824,
+      "longitude": 126.599,
+      "elevation": 52.0,
+      "type": "SS"
+    },
+    {
+      "stn": 174,
+      "name": "순천",
+      "latitude": 35.0204,
+      "longitude": 127.3694,
+      "elevation": 165.0,
+      "type": "SS"
+    },
+    {
+      "stn": 175,
+      "name": "진도(레)",
+      "latitude": 34.47211,
+      "longitude": 126.3238,
+      "elevation": 479.0,
+      "type": "SA"
+    },
+    {
+      "stn": 177,
+      "name": "홍성",
+      "latitude": 36.65759,
+      "longitude": 126.68772,
+      "elevation": 28.0,
+      "type": "SS"
+    },
+    {
+      "stn": 181,
+      "name": "서청주",
+      "latitude": 36.63994,
+      "longitude": 127.38458,
+      "elevation": 34.0,
+      "type": "SS"
+    },
+    {
+      "stn": 184,
+      "name": "제주",
+      "latitude": 33.51411,
+      "longitude": 126.52969,
+      "elevation": 21.0,
+      "type": "SS"
+    },
+    {
+      "stn": 185,
+      "name": "고산",
+      "latitude": 33.29382,
+      "longitude": 126.16283,
+      "elevation": 71.0,
+      "type": "SS"
+    },
+    {
+      "stn": 188,
+      "name": "성산",
+      "latitude": 33.38677,
+      "longitude": 126.8802,
+      "elevation": 20.0,
+      "type": "SS"
+    },
+    {
+      "stn": 189,
+      "name": "서귀포",
+      "latitude": 33.24616,
+      "longitude": 126.5653,
+      "elevation": 52.0,
+      "type": "SS"
+    },
+    {
+      "stn": 192,
+      "name": "진주",
+      "latitude": 35.16378,
+      "longitude": 128.04004,
+      "elevation": 29.0,
+      "type": "SS"
+    },
+    {
+      "stn": 201,
+      "name": "강화",
+      "latitude": 37.70739,
+      "longitude": 126.44634,
+      "elevation": 48.0,
+      "type": "SS"
+    },
+    {
+      "stn": 202,
+      "name": "양평",
+      "latitude": 37.48863,
+      "longitude": 127.49446,
+      "elevation": 47.0,
+      "type": "SS"
+    },
+    {
+      "stn": 203,
+      "name": "이천",
+      "latitude": 37.26399,
+      "longitude": 127.48421,
+      "elevation": 80.0,
+      "type": "SS"
+    },
+    {
+      "stn": 211,
+      "name": "인제",
+      "latitude": 38.05991,
+      "longitude": 128.16811,
+      "elevation": 202.0,
+      "type": "SS"
+    },
+    {
+      "stn": 212,
+      "name": "홍천",
+      "latitude": 37.6836,
+      "longitude": 127.88043,
+      "elevation": 140.0,
+      "type": "SS"
+    },
+    {
+      "stn": 216,
+      "name": "태백",
+      "latitude": 37.17038,
+      "longitude": 128.98929,
+      "elevation": 714.0,
+      "type": "SS"
+    },
+    {
+      "stn": 217,
+      "name": "정선군",
+      "latitude": 37.38071,
+      "longitude": 128.67312,
+      "elevation": 312.0,
+      "type": "SS"
+    },
+    {
+      "stn": 221,
+      "name": "제천",
+      "latitude": 37.15928,
+      "longitude": 128.19433,
+      "elevation": 265.0,
+      "type": "SS"
+    },
+    {
+      "stn": 226,
+      "name": "보은",
+      "latitude": 36.48761,
+      "longitude": 127.73415,
+      "elevation": 171.0,
+      "type": "SS"
+    },
+    {
+      "stn": 229,
+      "name": "북격렬비도 *",
+      "latitude": 36.62544,
+      "longitude": 125.55954,
+      "elevation": 105.0,
+      "type": "SA"
+    },
+    {
+      "stn": 230,
+      "name": "덕적북리",
+      "latitude": 37.2645,
+      "longitude": 126.10297,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 232,
+      "name": "천안",
+      "latitude": 36.76217,
+      "longitude": 127.29282,
+      "elevation": 85.0,
+      "type": "SS"
+    },
+    {
+      "stn": 235,
+      "name": "보령",
+      "latitude": 36.32724,
+      "longitude": 126.55744,
+      "elevation": 10.0,
+      "type": "SS"
+    },
+    {
+      "stn": 236,
+      "name": "부여",
+      "latitude": 36.27242,
+      "longitude": 126.92079,
+      "elevation": 13.0,
+      "type": "SS"
+    },
+    {
+      "stn": 238,
+      "name": "금산",
+      "latitude": 36.10563,
+      "longitude": 127.48175,
+      "elevation": 170.0,
+      "type": "SS"
+    },
+    {
+      "stn": 239,
+      "name": "세종",
+      "latitude": 36.48522,
+      "longitude": 127.24438,
+      "elevation": 90.0,
+      "type": "SS"
+    },
+    {
+      "stn": 243,
+      "name": "부안",
+      "latitude": 35.72961,
+      "longitude": 126.71657,
+      "elevation": 12.0,
+      "type": "SS"
+    },
+    {
+      "stn": 244,
+      "name": "임실",
+      "latitude": 35.61203,
+      "longitude": 127.28556,
+      "elevation": 247.0,
+      "type": "SS"
+    },
+    {
+      "stn": 245,
+      "name": "정읍",
+      "latitude": 35.56333,
+      "longitude": 126.83904,
+      "elevation": 69.0,
+      "type": "SS"
+    },
+    {
+      "stn": 247,
+      "name": "남원",
+      "latitude": 35.4213,
+      "longitude": 127.39652,
+      "elevation": 133.0,
+      "type": "SS"
+    },
+    {
+      "stn": 248,
+      "name": "장수",
+      "latitude": 35.65696,
+      "longitude": 127.52031,
+      "elevation": 407.0,
+      "type": "SS"
+    },
+    {
+      "stn": 251,
+      "name": "고창군",
+      "latitude": 35.42346,
+      "longitude": 126.69231,
+      "elevation": 50.0,
+      "type": "SS"
+    },
+    {
+      "stn": 252,
+      "name": "영광군",
+      "latitude": 35.28366,
+      "longitude": 126.47784,
+      "elevation": 37.0,
+      "type": "SS"
+    },
+    {
+      "stn": 253,
+      "name": "김해시",
+      "latitude": 35.22981,
+      "longitude": 128.89075,
+      "elevation": 55.0,
+      "type": "SS"
+    },
+    {
+      "stn": 254,
+      "name": "순창군",
+      "latitude": 35.37131,
+      "longitude": 127.1286,
+      "elevation": 129.0,
+      "type": "SS"
+    },
+    {
+      "stn": 255,
+      "name": "북창원",
+      "latitude": 35.22655,
+      "longitude": 128.6726,
+      "elevation": 51.0,
+      "type": "SS"
+    },
+    {
+      "stn": 257,
+      "name": "양산시",
+      "latitude": 35.30737,
+      "longitude": 129.02009,
+      "elevation": 6.0,
+      "type": "SS"
+    },
+    {
+      "stn": 258,
+      "name": "보성군",
+      "latitude": 34.76335,
+      "longitude": 127.21226,
+      "elevation": 1.0,
+      "type": "SS"
+    },
+    {
+      "stn": 259,
+      "name": "강진군",
+      "latitude": 34.64457,
+      "longitude": 126.78408,
+      "elevation": 16.0,
+      "type": "SS"
+    },
+    {
+      "stn": 260,
+      "name": "장흥",
+      "latitude": 34.68886,
+      "longitude": 126.91951,
+      "elevation": 44.0,
+      "type": "SS"
+    },
+    {
+      "stn": 261,
+      "name": "해남",
+      "latitude": 34.55375,
+      "longitude": 126.56907,
+      "elevation": 16.0,
+      "type": "SS"
+    },
+    {
+      "stn": 262,
+      "name": "고흥",
+      "latitude": 34.61826,
+      "longitude": 127.27572,
+      "elevation": 52.0,
+      "type": "SS"
+    },
+    {
+      "stn": 263,
+      "name": "의령군",
+      "latitude": 35.32258,
+      "longitude": 128.28812,
+      "elevation": 14.0,
+      "type": "SS"
+    },
+    {
+      "stn": 264,
+      "name": "함양군",
+      "latitude": 35.51138,
+      "longitude": 127.74538,
+      "elevation": 152.0,
+      "type": "SS"
+    },
+    {
+      "stn": 266,
+      "name": "광양시",
+      "latitude": 34.9434,
+      "longitude": 127.6914,
+      "elevation": 88.0,
+      "type": "SS"
+    },
+    {
+      "stn": 268,
+      "name": "진도군",
+      "latitude": 34.47296,
+      "longitude": 126.25846,
+      "elevation": 10.0,
+      "type": "SS"
+    },
+    {
+      "stn": 269,
+      "name": "안마도",
+      "latitude": 35.3469,
+      "longitude": 126.0305,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 271,
+      "name": "봉화",
+      "latitude": 36.94361,
+      "longitude": 128.91449,
+      "elevation": 325.0,
+      "type": "SS"
+    },
+    {
+      "stn": 272,
+      "name": "영주",
+      "latitude": 36.87183,
+      "longitude": 128.51687,
+      "elevation": 211.0,
+      "type": "SS"
+    },
+    {
+      "stn": 273,
+      "name": "문경",
+      "latitude": 36.62727,
+      "longitude": 128.14879,
+      "elevation": 173.0,
+      "type": "SS"
+    },
+    {
+      "stn": 276,
+      "name": "청송군",
+      "latitude": 36.4351,
+      "longitude": 129.04005,
+      "elevation": 209.0,
+      "type": "SS"
+    },
+    {
+      "stn": 277,
+      "name": "영덕",
+      "latitude": 36.53337,
+      "longitude": 129.40926,
+      "elevation": 41.0,
+      "type": "SS"
+    },
+    {
+      "stn": 278,
+      "name": "의성",
+      "latitude": 36.3561,
+      "longitude": 128.68864,
+      "elevation": 81.0,
+      "type": "SS"
+    },
+    {
+      "stn": 279,
+      "name": "구미",
+      "latitude": 36.13055,
+      "longitude": 128.32055,
+      "elevation": 49.0,
+      "type": "SS"
+    },
+    {
+      "stn": 281,
+      "name": "영천",
+      "latitude": 35.97742,
+      "longitude": 128.9514,
+      "elevation": 96.0,
+      "type": "SS"
+    },
+    {
+      "stn": 283,
+      "name": "경주시",
+      "latitude": 35.81747,
+      "longitude": 129.20123,
+      "elevation": 40.0,
+      "type": "SS"
+    },
+    {
+      "stn": 284,
+      "name": "거창",
+      "latitude": 35.66739,
+      "longitude": 127.9099,
+      "elevation": 228.0,
+      "type": "SS"
+    },
+    {
+      "stn": 285,
+      "name": "합천",
+      "latitude": 35.56505,
+      "longitude": 128.16994,
+      "elevation": 27.0,
+      "type": "SS"
+    },
+    {
+      "stn": 288,
+      "name": "밀양",
+      "latitude": 35.49147,
+      "longitude": 128.74412,
+      "elevation": 8.0,
+      "type": "SS"
+    },
+    {
+      "stn": 289,
+      "name": "산청",
+      "latitude": 35.413,
+      "longitude": 127.8791,
+      "elevation": 138.0,
+      "type": "SS"
+    },
+    {
+      "stn": 294,
+      "name": "거제",
+      "latitude": 34.88818,
+      "longitude": 128.60459,
+      "elevation": 45.0,
+      "type": "SS"
+    },
+    {
+      "stn": 295,
+      "name": "남해",
+      "latitude": 34.81662,
+      "longitude": 127.92641,
+      "elevation": 46.0,
+      "type": "SS"
+    },
+    {
+      "stn": 296,
+      "name": "북부산",
+      "latitude": 35.21778,
+      "longitude": 128.96024,
+      "elevation": 3.0,
+      "type": "SS"
+    },
+    {
+      "stn": 300,
+      "name": "말도",
+      "latitude": 35.85799,
+      "longitude": 126.31507,
+      "elevation": 44.0,
+      "type": "SA"
+    },
+    {
+      "stn": 301,
+      "name": "임자도",
+      "latitude": 35.09515,
+      "longitude": 126.11642,
+      "elevation": 14.0,
+      "type": "SA"
+    },
+    {
+      "stn": 302,
+      "name": "장산도",
+      "latitude": 34.64274,
+      "longitude": 126.18264,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 303,
+      "name": "가거도",
+      "latitude": 34.07275,
+      "longitude": 125.09741,
+      "elevation": 106.0,
+      "type": "SA"
+    },
+    {
+      "stn": 304,
+      "name": "신지도",
+      "latitude": 34.31801,
+      "longitude": 126.84849,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 305,
+      "name": "여서도",
+      "latitude": 33.98622,
+      "longitude": 126.92009,
+      "elevation": 35.0,
+      "type": "SA"
+    },
+    {
+      "stn": 306,
+      "name": "소리도",
+      "latitude": 34.43185,
+      "longitude": 127.8011,
+      "elevation": 3.0,
+      "type": "SA"
+    },
+    {
+      "stn": 308,
+      "name": "옥도",
+      "latitude": 34.68703,
+      "longitude": 126.07303,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 309,
+      "name": "판문점",
+      "latitude": 37.9464,
+      "longitude": 126.6866,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 310,
+      "name": "궁촌",
+      "latitude": 37.32471,
+      "longitude": 129.26472,
+      "elevation": 14.0,
+      "type": "SA"
+    },
+    {
+      "stn": 311,
+      "name": "가야산",
+      "latitude": 35.78915,
+      "longitude": 128.08673,
+      "elevation": 605.0,
+      "type": "SA"
+    },
+    {
+      "stn": 312,
+      "name": "주왕산",
+      "latitude": 36.39314,
+      "longitude": 129.14128,
+      "elevation": 262.0,
+      "type": "SA"
+    },
+    {
+      "stn": 313,
+      "name": "양지암",
+      "latitude": 34.88208,
+      "longitude": 128.74127,
+      "elevation": 70.0,
+      "type": "SA"
+    },
+    {
+      "stn": 314,
+      "name": "설천봉",
+      "latitude": 35.86621,
+      "longitude": 127.74312,
+      "elevation": 1515.0,
+      "type": "SA"
+    },
+    {
+      "stn": 315,
+      "name": "성삼재",
+      "latitude": 35.30673,
+      "longitude": 127.51079,
+      "elevation": 1088.0,
+      "type": "SA"
+    },
+    {
+      "stn": 316,
+      "name": "무등산",
+      "latitude": 35.11438,
+      "longitude": 126.99743,
+      "elevation": 912.0,
+      "type": "SA"
+    },
+    {
+      "stn": 317,
+      "name": "구이",
+      "latitude": 35.72951,
+      "longitude": 127.11418,
+      "elevation": 106.0,
+      "type": "SA"
+    },
+    {
+      "stn": 318,
+      "name": "평창용산",
+      "latitude": 37.65328,
+      "longitude": 128.68208,
+      "elevation": 852.0,
+      "type": "SA"
+    },
+    {
+      "stn": 319,
+      "name": "천부",
+      "latitude": 37.53751,
+      "longitude": 130.87154,
+      "elevation": 58.0,
+      "type": "SA"
+    },
+    {
+      "stn": 320,
+      "name": "향로봉",
+      "latitude": 38.33104,
+      "longitude": 128.31375,
+      "elevation": 1264.0,
+      "type": "SA"
+    },
+    {
+      "stn": 321,
+      "name": "원통",
+      "latitude": 38.1147,
+      "longitude": 128.1963,
+      "elevation": 254.0,
+      "type": "SA"
+    },
+    {
+      "stn": 322,
+      "name": "상서",
+      "latitude": 38.20067,
+      "longitude": 127.66263,
+      "elevation": 223.0,
+      "type": "SA"
+    },
+    {
+      "stn": 323,
+      "name": "마현",
+      "latitude": 38.27268,
+      "longitude": 127.52551,
+      "elevation": 276.0,
+      "type": "SA"
+    },
+    {
+      "stn": 324,
+      "name": "송계",
+      "latitude": 36.91019,
+      "longitude": 128.07446,
+      "elevation": 156.0,
+      "type": "SA"
+    },
+    {
+      "stn": 325,
+      "name": "백운",
+      "latitude": 37.14449,
+      "longitude": 128.02526,
+      "elevation": 231.0,
+      "type": "SA"
+    },
+    {
+      "stn": 326,
+      "name": "용문산",
+      "latitude": 37.54553,
+      "longitude": 127.61126,
+      "elevation": 191.0,
+      "type": "SA"
+    },
+    {
+      "stn": 327,
+      "name": "청주금천",
+      "latitude": 36.62611,
+      "longitude": 127.51278,
+      "elevation": 97.0,
+      "type": "SA"
+    },
+    {
+      "stn": 328,
+      "name": "상예",
+      "latitude": 33.2505,
+      "longitude": 126.39838,
+      "elevation": 61.0,
+      "type": "SA"
+    },
+    {
+      "stn": 329,
+      "name": "산천단",
+      "latitude": 33.44734,
+      "longitude": 126.56546,
+      "elevation": 377.0,
+      "type": "SA"
+    },
+    {
+      "stn": 330,
+      "name": "대흘",
+      "latitude": 33.50081,
+      "longitude": 126.64947,
+      "elevation": 144.0,
+      "type": "SA"
+    },
+    {
+      "stn": 331,
+      "name": "제주색달",
+      "latitude": 33.29554,
+      "longitude": 126.42053,
+      "elevation": 431.0,
+      "type": "SA"
+    },
+    {
+      "stn": 332,
+      "name": "등봉",
+      "latitude": 37.44343,
+      "longitude": 129.12207,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 333,
+      "name": "동해심곡",
+      "latitude": 37.58098,
+      "longitude": 129.08287,
+      "elevation": 16.0,
+      "type": "SA"
+    },
+    {
+      "stn": 334,
+      "name": "중앙 *",
+      "latitude": 38.20702,
+      "longitude": 128.59194,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 335,
+      "name": "횡성강림",
+      "latitude": 37.38191,
+      "longitude": 128.14393,
+      "elevation": 408.0,
+      "type": "SA"
+    },
+    {
+      "stn": 336,
+      "name": "매일 *",
+      "latitude": 37.56094,
+      "longitude": 128.11021,
+      "elevation": 211.0,
+      "type": "SA"
+    },
+    {
+      "stn": 337,
+      "name": "우항 *",
+      "latitude": 37.4597,
+      "longitude": 128.0632,
+      "elevation": 202.0,
+      "type": "SA"
+    },
+    {
+      "stn": 338,
+      "name": "둔내",
+      "latitude": 37.50568,
+      "longitude": 128.21068,
+      "elevation": 486.0,
+      "type": "SA"
+    },
+    {
+      "stn": 339,
+      "name": "서원",
+      "latitude": 37.48915,
+      "longitude": 127.8819,
+      "elevation": 251.0,
+      "type": "SA"
+    },
+    {
+      "stn": 340,
+      "name": "공근",
+      "latitude": 37.52823,
+      "longitude": 127.98047,
+      "elevation": 138.0,
+      "type": "SA"
+    },
+    {
+      "stn": 341,
+      "name": "서전주",
+      "latitude": 35.82891,
+      "longitude": 127.05258,
+      "elevation": 33.0,
+      "type": "SA"
+    },
+    {
+      "stn": 342,
+      "name": "광산진곡",
+      "latitude": 35.21978,
+      "longitude": 126.79509,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 343,
+      "name": "연천백의",
+      "latitude": 38.02222,
+      "longitude": 127.10972,
+      "elevation": 85.0,
+      "type": "SA"
+    },
+    {
+      "stn": 344,
+      "name": "칠성",
+      "latitude": 36.78757,
+      "longitude": 127.84728,
+      "elevation": 116.0,
+      "type": "SA"
+    },
+    {
+      "stn": 345,
+      "name": "학성",
+      "latitude": 37.37462,
+      "longitude": 127.94576,
+      "elevation": 109.0,
+      "type": "SA"
+    },
+    {
+      "stn": 346,
+      "name": "강릉구정",
+      "latitude": 37.71199,
+      "longitude": 128.89722,
+      "elevation": 53.0,
+      "type": "SA"
+    },
+    {
+      "stn": 347,
+      "name": "귀래",
+      "latitude": 37.22755,
+      "longitude": 127.85685,
+      "elevation": 152.0,
+      "type": "SA"
+    },
+    {
+      "stn": 348,
+      "name": "하조대",
+      "latitude": 38.02572,
+      "longitude": 128.71678,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 349,
+      "name": "시동",
+      "latitude": 37.59997,
+      "longitude": 127.84308,
+      "elevation": 275.0,
+      "type": "SA"
+    },
+    {
+      "stn": 350,
+      "name": "조침령",
+      "latitude": 37.99534,
+      "longitude": 128.49556,
+      "elevation": 607.0,
+      "type": "SA"
+    },
+    {
+      "stn": 351,
+      "name": "남면",
+      "latitude": 37.8978,
+      "longitude": 126.9768,
+      "elevation": 127.0,
+      "type": "SG"
+    },
+    {
+      "stn": 352,
+      "name": "장흥면 *",
+      "latitude": 37.71794,
+      "longitude": 126.9412,
+      "elevation": 103.0,
+      "type": "SG"
+    },
+    {
+      "stn": 355,
+      "name": "서탄면 *",
+      "latitude": 37.10823,
+      "longitude": 127.03537,
+      "elevation": 29.0,
+      "type": "SG"
+    },
+    {
+      "stn": 356,
+      "name": "고덕면 *",
+      "latitude": 37.04235,
+      "longitude": 127.0178,
+      "elevation": 28.0,
+      "type": "SG"
+    },
+    {
+      "stn": 358,
+      "name": "현덕면 *",
+      "latitude": 36.96737,
+      "longitude": 126.92171,
+      "elevation": 29.0,
+      "type": "SG"
+    },
+    {
+      "stn": 359,
+      "name": "선단동 *",
+      "latitude": 37.85428,
+      "longitude": 127.15919,
+      "elevation": 129.0,
+      "type": "SG"
+    },
+    {
+      "stn": 360,
+      "name": "내촌면 *",
+      "latitude": 37.78598,
+      "longitude": 127.22882,
+      "elevation": 127.0,
+      "type": "SG"
+    },
+    {
+      "stn": 361,
+      "name": "영중면 *",
+      "latitude": 38.00531,
+      "longitude": 127.24488,
+      "elevation": 96.0,
+      "type": "SG"
+    },
+    {
+      "stn": 363,
+      "name": "북후",
+      "latitude": 36.66373,
+      "longitude": 128.70106,
+      "elevation": 140.0,
+      "type": "SA"
+    },
+    {
+      "stn": 364,
+      "name": "분당구 *",
+      "latitude": 37.38276,
+      "longitude": 127.11901,
+      "elevation": 56.0,
+      "type": "SG"
+    },
+    {
+      "stn": 365,
+      "name": "석수동 *",
+      "latitude": 37.40925,
+      "longitude": 126.89514,
+      "elevation": 30.0,
+      "type": "SG"
+    },
+    {
+      "stn": 366,
+      "name": "오전동",
+      "latitude": 37.39397,
+      "longitude": 127.00756,
+      "elevation": 115.0,
+      "type": "SG"
+    },
+    {
+      "stn": 367,
+      "name": "신현동 *",
+      "latitude": 37.40617,
+      "longitude": 126.78457,
+      "elevation": 17.0,
+      "type": "SG"
+    },
+    {
+      "stn": 368,
+      "name": "수택동 *",
+      "latitude": 37.59924,
+      "longitude": 127.15029,
+      "elevation": 37.0,
+      "type": "SG"
+    },
+    {
+      "stn": 369,
+      "name": "수리산길 *",
+      "latitude": 37.36404,
+      "longitude": 126.91692,
+      "elevation": 125.0,
+      "type": "SG"
+    },
+    {
+      "stn": 370,
+      "name": "이동어비",
+      "latitude": 37.11568,
+      "longitude": 127.22159,
+      "elevation": 55.0,
+      "type": "SG"
+    },
+    {
+      "stn": 371,
+      "name": "기흥구갈",
+      "latitude": 37.28045,
+      "longitude": 127.11452,
+      "elevation": 102.0,
+      "type": "SG"
+    },
+    {
+      "stn": 372,
+      "name": "은현면 *",
+      "latitude": 37.87496,
+      "longitude": 127.02463,
+      "elevation": 89.0,
+      "type": "SG"
+    },
+    {
+      "stn": 373,
+      "name": "양주1 *",
+      "latitude": 37.77327,
+      "longitude": 127.04379,
+      "elevation": 64.0,
+      "type": "SG"
+    },
+    {
+      "stn": 374,
+      "name": "청북 *",
+      "latitude": 37.04652,
+      "longitude": 126.97065,
+      "elevation": 33.0,
+      "type": "SG"
+    },
+    {
+      "stn": 375,
+      "name": "백석읍 *",
+      "latitude": 37.79461,
+      "longitude": 126.9855,
+      "elevation": 110.0,
+      "type": "SG"
+    },
+    {
+      "stn": 376,
+      "name": "광명노온",
+      "latitude": 37.44738,
+      "longitude": 126.85895,
+      "elevation": 69.0,
+      "type": "SA"
+    },
+    {
+      "stn": 377,
+      "name": "안양만안",
+      "latitude": 37.39523,
+      "longitude": 126.89194,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 378,
+      "name": "정림",
+      "latitude": 36.30361,
+      "longitude": 127.36278,
+      "elevation": 71.0,
+      "type": "SA"
+    },
+    {
+      "stn": 379,
+      "name": "번암",
+      "latitude": 35.54046,
+      "longitude": 127.5463,
+      "elevation": 292.0,
+      "type": "SA"
+    },
+    {
+      "stn": 400,
+      "name": "강남",
+      "latitude": 37.4982,
+      "longitude": 127.08162,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 401,
+      "name": "서초",
+      "latitude": 37.48462,
+      "longitude": 127.02601,
+      "elevation": 33.0,
+      "type": "SA"
+    },
+    {
+      "stn": 402,
+      "name": "강동",
+      "latitude": 37.55556,
+      "longitude": 127.14498,
+      "elevation": 55.0,
+      "type": "SA"
+    },
+    {
+      "stn": 403,
+      "name": "송파 *",
+      "latitude": 37.47426,
+      "longitude": 127.12538,
+      "elevation": 54.0,
+      "type": "SA"
+    },
+    {
+      "stn": 404,
+      "name": "강서",
+      "latitude": 37.5739,
+      "longitude": 126.82953,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 405,
+      "name": "양천",
+      "latitude": 37.52823,
+      "longitude": 126.87937,
+      "elevation": 23.0,
+      "type": "SA"
+    },
+    {
+      "stn": 406,
+      "name": "도봉",
+      "latitude": 37.66557,
+      "longitude": 127.03042,
+      "elevation": 57.0,
+      "type": "SA"
+    },
+    {
+      "stn": 407,
+      "name": "노원",
+      "latitude": 37.62186,
+      "longitude": 127.09192,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 408,
+      "name": "동대문",
+      "latitude": 37.58463,
+      "longitude": 127.06036,
+      "elevation": 54.0,
+      "type": "SA"
+    },
+    {
+      "stn": 409,
+      "name": "중랑",
+      "latitude": 37.58551,
+      "longitude": 127.08682,
+      "elevation": 39.0,
+      "type": "SA"
+    },
+    {
+      "stn": 410,
+      "name": "기상청",
+      "latitude": 37.4933,
+      "longitude": 126.91746,
+      "elevation": 42.0,
+      "type": "SA"
+    },
+    {
+      "stn": 411,
+      "name": "마포",
+      "latitude": 37.55165,
+      "longitude": 126.92915,
+      "elevation": 101.0,
+      "type": "SA"
+    },
+    {
+      "stn": 412,
+      "name": "서대문",
+      "latitude": 37.57047,
+      "longitude": 126.94078,
+      "elevation": 103.0,
+      "type": "SA"
+    },
+    {
+      "stn": 413,
+      "name": "광진",
+      "latitude": 37.5366,
+      "longitude": 127.08524,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 414,
+      "name": "성북",
+      "latitude": 37.61134,
+      "longitude": 126.99981,
+      "elevation": 129.0,
+      "type": "SA"
+    },
+    {
+      "stn": 415,
+      "name": "용산",
+      "latitude": 37.51955,
+      "longitude": 126.97629,
+      "elevation": 32.0,
+      "type": "SA"
+    },
+    {
+      "stn": 416,
+      "name": "은평",
+      "latitude": 37.64647,
+      "longitude": 126.94273,
+      "elevation": 55.0,
+      "type": "SA"
+    },
+    {
+      "stn": 417,
+      "name": "금천",
+      "latitude": 37.46551,
+      "longitude": 126.90016,
+      "elevation": 45.0,
+      "type": "SA"
+    },
+    {
+      "stn": 418,
+      "name": "한강 *",
+      "latitude": 37.52489,
+      "longitude": 126.93904,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 419,
+      "name": "중구 *",
+      "latitude": 37.55236,
+      "longitude": 126.98736,
+      "elevation": 267.0,
+      "type": "SA"
+    },
+    {
+      "stn": 421,
+      "name": "성동",
+      "latitude": 37.54721,
+      "longitude": 127.03885,
+      "elevation": 35.0,
+      "type": "SA"
+    },
+    {
+      "stn": 423,
+      "name": "구로",
+      "latitude": 37.49328,
+      "longitude": 126.82629,
+      "elevation": 56.0,
+      "type": "SA"
+    },
+    {
+      "stn": 424,
+      "name": "강북",
+      "latitude": 37.63801,
+      "longitude": 127.00981,
+      "elevation": 70.0,
+      "type": "SA"
+    },
+    {
+      "stn": 425,
+      "name": "남현",
+      "latitude": 37.46347,
+      "longitude": 126.98154,
+      "elevation": 113.0,
+      "type": "SA"
+    },
+    {
+      "stn": 426,
+      "name": "백령(레)",
+      "latitude": 37.96611,
+      "longitude": 124.63048,
+      "elevation": 147.0,
+      "type": "SA"
+    },
+    {
+      "stn": 427,
+      "name": "양촌",
+      "latitude": 37.66877,
+      "longitude": 126.64721,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 428,
+      "name": "하남덕풍",
+      "latitude": 37.55124,
+      "longitude": 127.21278,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 430,
+      "name": "경기 *",
+      "latitude": 37.27464,
+      "longitude": 127.00971,
+      "elevation": 90.0,
+      "type": "SG"
+    },
+    {
+      "stn": 431,
+      "name": "신곡",
+      "latitude": 37.74874,
+      "longitude": 127.07179,
+      "elevation": 53.0,
+      "type": "SG"
+    },
+    {
+      "stn": 432,
+      "name": "향남 *",
+      "latitude": 37.13087,
+      "longitude": 126.92063,
+      "elevation": 44.0,
+      "type": "SG"
+    },
+    {
+      "stn": 433,
+      "name": "부천",
+      "latitude": 37.5006,
+      "longitude": 126.76359,
+      "elevation": 15.0,
+      "type": "SG"
+    },
+    {
+      "stn": 434,
+      "name": "안양 *",
+      "latitude": 37.39436,
+      "longitude": 126.95685,
+      "elevation": 78.0,
+      "type": "SG"
+    },
+    {
+      "stn": 435,
+      "name": "고잔 *",
+      "latitude": 37.33262,
+      "longitude": 126.83397,
+      "elevation": 73.0,
+      "type": "SG"
+    },
+    {
+      "stn": 436,
+      "name": "처인역삼 *",
+      "latitude": 37.23444,
+      "longitude": 127.18839,
+      "elevation": 111.0,
+      "type": "SG"
+    },
+    {
+      "stn": 437,
+      "name": "광명 *",
+      "latitude": 37.47867,
+      "longitude": 126.86531,
+      "elevation": 53.0,
+      "type": "SG"
+    },
+    {
+      "stn": 438,
+      "name": "군포",
+      "latitude": 37.36148,
+      "longitude": 126.93534,
+      "elevation": 85.0,
+      "type": "SG"
+    },
+    {
+      "stn": 439,
+      "name": "진안 *",
+      "latitude": 37.20877,
+      "longitude": 127.0357,
+      "elevation": 43.0,
+      "type": "SG"
+    },
+    {
+      "stn": 440,
+      "name": "설봉 *",
+      "latitude": 37.27839,
+      "longitude": 127.44063,
+      "elevation": 87.0,
+      "type": "SG"
+    },
+    {
+      "stn": 441,
+      "name": "김포",
+      "latitude": 37.60758,
+      "longitude": 126.76244,
+      "elevation": 28.0,
+      "type": "SG"
+    },
+    {
+      "stn": 442,
+      "name": "지월",
+      "latitude": 37.41883,
+      "longitude": 127.28569,
+      "elevation": 37.0,
+      "type": "SG"
+    },
+    {
+      "stn": 443,
+      "name": "보개",
+      "latitude": 37.03258,
+      "longitude": 127.30746,
+      "elevation": 71.0,
+      "type": "SG"
+    },
+    {
+      "stn": 444,
+      "name": "하남",
+      "latitude": 37.53794,
+      "longitude": 127.21367,
+      "elevation": 28.0,
+      "type": "SG"
+    },
+    {
+      "stn": 445,
+      "name": "의왕",
+      "latitude": 37.33753,
+      "longitude": 126.96798,
+      "elevation": 91.0,
+      "type": "SG"
+    },
+    {
+      "stn": 446,
+      "name": "남촌",
+      "latitude": 37.14031,
+      "longitude": 127.06373,
+      "elevation": 17.0,
+      "type": "SG"
+    },
+    {
+      "stn": 447,
+      "name": "북내",
+      "latitude": 37.32983,
+      "longitude": 127.67685,
+      "elevation": 89.0,
+      "type": "SG"
+    },
+    {
+      "stn": 448,
+      "name": "산북",
+      "latitude": 37.40228,
+      "longitude": 127.46399,
+      "elevation": 217.0,
+      "type": "SG"
+    },
+    {
+      "stn": 449,
+      "name": "옥천",
+      "latitude": 37.51002,
+      "longitude": 127.44809,
+      "elevation": 32.0,
+      "type": "SG"
+    },
+    {
+      "stn": 450,
+      "name": "주교",
+      "latitude": 37.5984,
+      "longitude": 126.84896,
+      "elevation": 13.0,
+      "type": "SG"
+    },
+    {
+      "stn": 451,
+      "name": "오남 *",
+      "latitude": 37.69851,
+      "longitude": 127.20483,
+      "elevation": 88.0,
+      "type": "SG"
+    },
+    {
+      "stn": 452,
+      "name": "신북 *",
+      "latitude": 37.93408,
+      "longitude": 127.22638,
+      "elevation": 95.0,
+      "type": "SG"
+    },
+    {
+      "stn": 453,
+      "name": "소하",
+      "latitude": 37.44205,
+      "longitude": 126.89644,
+      "elevation": 15.0,
+      "type": "SG"
+    },
+    {
+      "stn": 454,
+      "name": "하봉암 *",
+      "latitude": 37.97426,
+      "longitude": 127.06693,
+      "elevation": 71.0,
+      "type": "SG"
+    },
+    {
+      "stn": 455,
+      "name": "경기가평",
+      "latitude": 37.84598,
+      "longitude": 127.50083,
+      "elevation": 72.0,
+      "type": "SG"
+    },
+    {
+      "stn": 456,
+      "name": "연천 *",
+      "latitude": 38.09632,
+      "longitude": 127.07564,
+      "elevation": 73.0,
+      "type": "SG"
+    },
+    {
+      "stn": 457,
+      "name": "춘궁 *",
+      "latitude": 37.522,
+      "longitude": 127.19412,
+      "elevation": 55.0,
+      "type": "SG"
+    },
+    {
+      "stn": 458,
+      "name": "퇴촌 *",
+      "latitude": 37.4747,
+      "longitude": 127.30579,
+      "elevation": 45.0,
+      "type": "SG"
+    },
+    {
+      "stn": 459,
+      "name": "오포 *",
+      "latitude": 37.34545,
+      "longitude": 127.19675,
+      "elevation": 134.0,
+      "type": "SG"
+    },
+    {
+      "stn": 460,
+      "name": "실촌 *",
+      "latitude": 37.36887,
+      "longitude": 127.40541,
+      "elevation": 88.0,
+      "type": "SG"
+    },
+    {
+      "stn": 461,
+      "name": "마장 *",
+      "latitude": 37.24896,
+      "longitude": 127.35799,
+      "elevation": 110.0,
+      "type": "SG"
+    },
+    {
+      "stn": 462,
+      "name": "모가 *",
+      "latitude": 37.17172,
+      "longitude": 127.48022,
+      "elevation": 91.0,
+      "type": "SG"
+    },
+    {
+      "stn": 463,
+      "name": "흥천",
+      "latitude": 37.33164,
+      "longitude": 127.54805,
+      "elevation": 48.0,
+      "type": "SG"
+    },
+    {
+      "stn": 464,
+      "name": "점동",
+      "latitude": 37.20418,
+      "longitude": 127.66095,
+      "elevation": 68.0,
+      "type": "SG"
+    },
+    {
+      "stn": 465,
+      "name": "가남",
+      "latitude": 37.20354,
+      "longitude": 127.54852,
+      "elevation": 63.0,
+      "type": "SG"
+    },
+    {
+      "stn": 466,
+      "name": "금사",
+      "latitude": 37.38974,
+      "longitude": 127.53435,
+      "elevation": 31.0,
+      "type": "SG"
+    },
+    {
+      "stn": 467,
+      "name": "양성",
+      "latitude": 37.09419,
+      "longitude": 127.21577,
+      "elevation": 93.0,
+      "type": "SG"
+    },
+    {
+      "stn": 468,
+      "name": "서운",
+      "latitude": 36.951417,
+      "longitude": 127.258207,
+      "elevation": 54.0,
+      "type": "SG"
+    },
+    {
+      "stn": 469,
+      "name": "일죽",
+      "latitude": 37.14077,
+      "longitude": 127.43374,
+      "elevation": 152.0,
+      "type": "SG"
+    },
+    {
+      "stn": 470,
+      "name": "고삼",
+      "latitude": 37.08056,
+      "longitude": 127.26962,
+      "elevation": 41.0,
+      "type": "SG"
+    },
+    {
+      "stn": 471,
+      "name": "송탄 *",
+      "latitude": 37.06639,
+      "longitude": 127.06491,
+      "elevation": 63.0,
+      "type": "SG"
+    },
+    {
+      "stn": 472,
+      "name": "포승 *",
+      "latitude": 36.9845,
+      "longitude": 126.85475,
+      "elevation": 19.0,
+      "type": "SG"
+    },
+    {
+      "stn": 473,
+      "name": "가산 *",
+      "latitude": 37.84864,
+      "longitude": 127.18636,
+      "elevation": 135.0,
+      "type": "SG"
+    },
+    {
+      "stn": 474,
+      "name": "영북 *",
+      "latitude": 38.08909,
+      "longitude": 127.2755,
+      "elevation": 143.0,
+      "type": "SG"
+    },
+    {
+      "stn": 475,
+      "name": "관인 *",
+      "latitude": 38.15774,
+      "longitude": 127.2512,
+      "elevation": 186.0,
+      "type": "SG"
+    },
+    {
+      "stn": 476,
+      "name": "화현",
+      "latitude": 37.90132,
+      "longitude": 127.28831,
+      "elevation": 152.0,
+      "type": "SG"
+    },
+    {
+      "stn": 477,
+      "name": "상패 *",
+      "latitude": 37.9056,
+      "longitude": 127.0441,
+      "elevation": 71.0,
+      "type": "SG"
+    },
+    {
+      "stn": 478,
+      "name": "왕징 *",
+      "latitude": 38.05857,
+      "longitude": 127.01279,
+      "elevation": 37.0,
+      "type": "SG"
+    },
+    {
+      "stn": 479,
+      "name": "장남 *",
+      "latitude": 37.98183,
+      "longitude": 126.88427,
+      "elevation": 33.0,
+      "type": "SG"
+    },
+    {
+      "stn": 480,
+      "name": "미산 *",
+      "latitude": 38.04743,
+      "longitude": 126.99289,
+      "elevation": 42.0,
+      "type": "SG"
+    },
+    {
+      "stn": 481,
+      "name": "탄현 *",
+      "latitude": 37.80246,
+      "longitude": 126.71624,
+      "elevation": 21.0,
+      "type": "SG"
+    },
+    {
+      "stn": 482,
+      "name": "광탄 *",
+      "latitude": 37.77602,
+      "longitude": 126.85131,
+      "elevation": 43.0,
+      "type": "SG"
+    },
+    {
+      "stn": 483,
+      "name": "진동 *",
+      "latitude": 37.92526,
+      "longitude": 126.78913,
+      "elevation": 18.0,
+      "type": "SG"
+    },
+    {
+      "stn": 484,
+      "name": "창현 *",
+      "latitude": 37.64656,
+      "longitude": 127.31645,
+      "elevation": 122.0,
+      "type": "SG"
+    },
+    {
+      "stn": 485,
+      "name": "신천 *",
+      "latitude": 37.67617,
+      "longitude": 127.49483,
+      "elevation": 76.0,
+      "type": "SG"
+    },
+    {
+      "stn": 486,
+      "name": "외서 *",
+      "latitude": 37.73474,
+      "longitude": 127.41448,
+      "elevation": 50.0,
+      "type": "SG"
+    },
+    {
+      "stn": 487,
+      "name": "대곶",
+      "latitude": 37.64527,
+      "longitude": 126.55229,
+      "elevation": 13.0,
+      "type": "SG"
+    },
+    {
+      "stn": 488,
+      "name": "송산",
+      "latitude": 37.21794,
+      "longitude": 126.73006,
+      "elevation": 10.0,
+      "type": "SG"
+    },
+    {
+      "stn": 489,
+      "name": "서신 *",
+      "latitude": 37.16658,
+      "longitude": 126.70881,
+      "elevation": 25.0,
+      "type": "SG"
+    },
+    {
+      "stn": 491,
+      "name": "군남 *",
+      "latitude": 38.08521,
+      "longitude": 127.01899,
+      "elevation": 40.0,
+      "type": "SG"
+    },
+    {
+      "stn": 492,
+      "name": "학온동 *",
+      "latitude": 37.41552,
+      "longitude": 126.85133,
+      "elevation": 73.0,
+      "type": "SG"
+    },
+    {
+      "stn": 493,
+      "name": "송악",
+      "latitude": 36.73615,
+      "longitude": 127.00805,
+      "elevation": 35.0,
+      "type": "SA"
+    },
+    {
+      "stn": 494,
+      "name": "세종고운",
+      "latitude": 36.53083,
+      "longitude": 127.24028,
+      "elevation": 106.0,
+      "type": "SA"
+    },
+    {
+      "stn": 495,
+      "name": "공도",
+      "latitude": 36.98062,
+      "longitude": 127.16254,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 496,
+      "name": "세종금남",
+      "latitude": 36.45853,
+      "longitude": 127.26876,
+      "elevation": 27.0,
+      "type": "SA"
+    },
+    {
+      "stn": 497,
+      "name": "삽당령",
+      "latitude": 37.57516,
+      "longitude": 128.85147,
+      "elevation": 660.0,
+      "type": "SA"
+    },
+    {
+      "stn": 498,
+      "name": "구룡령",
+      "latitude": 37.87925,
+      "longitude": 128.51447,
+      "elevation": 1019.0,
+      "type": "SA"
+    },
+    {
+      "stn": 500,
+      "name": "양도",
+      "latitude": 37.66571,
+      "longitude": 126.47015,
+      "elevation": 48.0,
+      "type": "SA"
+    },
+    {
+      "stn": 501,
+      "name": "대연평",
+      "latitude": 37.65891,
+      "longitude": 125.69819,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 502,
+      "name": "교동",
+      "latitude": 37.78944,
+      "longitude": 126.29164,
+      "elevation": 14.0,
+      "type": "SA"
+    },
+    {
+      "stn": 503,
+      "name": "도라산",
+      "latitude": 37.90804,
+      "longitude": 126.71193,
+      "elevation": 18.0,
+      "type": "SA"
+    },
+    {
+      "stn": 504,
+      "name": "포천",
+      "latitude": 37.87035,
+      "longitude": 127.18073,
+      "elevation": 105.0,
+      "type": "SA"
+    },
+    {
+      "stn": 505,
+      "name": "가평조종",
+      "latitude": 37.82439,
+      "longitude": 127.34543,
+      "elevation": 170.0,
+      "type": "SA"
+    },
+    {
+      "stn": 506,
+      "name": "파주금촌",
+      "latitude": 37.74823,
+      "longitude": 126.77693,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 507,
+      "name": "창수",
+      "latitude": 38.02479,
+      "longitude": 127.14358,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 508,
+      "name": "왕산",
+      "latitude": 37.46649,
+      "longitude": 126.36093,
+      "elevation": 141.0,
+      "type": "SA"
+    },
+    {
+      "stn": 509,
+      "name": "관악",
+      "latitude": 37.45284,
+      "longitude": 126.95015,
+      "elevation": 142.0,
+      "type": "SA"
+    },
+    {
+      "stn": 510,
+      "name": "영등포 *",
+      "latitude": 37.52706,
+      "longitude": 126.90705,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 511,
+      "name": "경서동",
+      "latitude": 37.5675,
+      "longitude": 126.6351,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 512,
+      "name": "인천연수",
+      "latitude": 37.39684,
+      "longitude": 126.66209,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 513,
+      "name": "덕적지도",
+      "latitude": 37.06551,
+      "longitude": 126.01427,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 514,
+      "name": "대부도",
+      "latitude": 37.23767,
+      "longitude": 126.5787,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 515,
+      "name": "운평",
+      "latitude": 37.08453,
+      "longitude": 126.77389,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 516,
+      "name": "안성",
+      "latitude": 37.00371,
+      "longitude": 127.25017,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 517,
+      "name": "간성",
+      "latitude": 38.3851,
+      "longitude": 128.47523,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 518,
+      "name": "해안",
+      "latitude": 38.26958,
+      "longitude": 128.1211,
+      "elevation": 468.0,
+      "type": "SA"
+    },
+    {
+      "stn": 519,
+      "name": "사내",
+      "latitude": 38.07545,
+      "longitude": 127.51941,
+      "elevation": 298.0,
+      "type": "SA"
+    },
+    {
+      "stn": 520,
+      "name": "설악동",
+      "latitude": 38.16705,
+      "longitude": 128.51818,
+      "elevation": 136.0,
+      "type": "SA"
+    },
+    {
+      "stn": 522,
+      "name": "화촌",
+      "latitude": 37.78712,
+      "longitude": 127.9838,
+      "elevation": 198.0,
+      "type": "SA"
+    },
+    {
+      "stn": 523,
+      "name": "주문진",
+      "latitude": 37.89905,
+      "longitude": 128.82138,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 524,
+      "name": "경포",
+      "latitude": 37.78626,
+      "longitude": 128.89382,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 526,
+      "name": "평창",
+      "latitude": 37.37748,
+      "longitude": 128.39469,
+      "elevation": 303.0,
+      "type": "SA"
+    },
+    {
+      "stn": 527,
+      "name": "신동",
+      "latitude": 37.21108,
+      "longitude": 128.64126,
+      "elevation": 392.0,
+      "type": "SA"
+    },
+    {
+      "stn": 529,
+      "name": "원덕",
+      "latitude": 37.14156,
+      "longitude": 129.28585,
+      "elevation": 36.0,
+      "type": "SA"
+    },
+    {
+      "stn": 530,
+      "name": "태하",
+      "latitude": 37.5151,
+      "longitude": 130.8118,
+      "elevation": 178.0,
+      "type": "SA"
+    },
+    {
+      "stn": 531,
+      "name": "가평북면",
+      "latitude": 37.89807,
+      "longitude": 127.55219,
+      "elevation": 110.0,
+      "type": "SA"
+    },
+    {
+      "stn": 532,
+      "name": "의정부",
+      "latitude": 37.73476,
+      "longitude": 127.07349,
+      "elevation": 89.0,
+      "type": "SA"
+    },
+    {
+      "stn": 533,
+      "name": "백사",
+      "latitude": 37.32779,
+      "longitude": 127.48079,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 534,
+      "name": "장호원",
+      "latitude": 37.121,
+      "longitude": 127.61058,
+      "elevation": 88.0,
+      "type": "SA"
+    },
+    {
+      "stn": 535,
+      "name": "서석",
+      "latitude": 37.71701,
+      "longitude": 128.18265,
+      "elevation": 314.0,
+      "type": "SA"
+    },
+    {
+      "stn": 536,
+      "name": "횡성",
+      "latitude": 37.4876,
+      "longitude": 127.97242,
+      "elevation": 114.0,
+      "type": "SA"
+    },
+    {
+      "stn": 537,
+      "name": "임계",
+      "latitude": 37.48323,
+      "longitude": 128.84589,
+      "elevation": 488.0,
+      "type": "SA"
+    },
+    {
+      "stn": 538,
+      "name": "신서",
+      "latitude": 38.17254,
+      "longitude": 127.10301,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 539,
+      "name": "포천이동",
+      "latitude": 38.02405,
+      "longitude": 127.36815,
+      "elevation": 145.0,
+      "type": "SA"
+    },
+    {
+      "stn": 540,
+      "name": "고양",
+      "latitude": 37.6373,
+      "longitude": 126.892,
+      "elevation": 45.0,
+      "type": "SA"
+    },
+    {
+      "stn": 541,
+      "name": "남양주",
+      "latitude": 37.63405,
+      "longitude": 127.15055,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 542,
+      "name": "청평",
+      "latitude": 37.68414,
+      "longitude": 127.38017,
+      "elevation": 42.0,
+      "type": "SA"
+    },
+    {
+      "stn": 543,
+      "name": "영종도",
+      "latitude": 37.499,
+      "longitude": 126.54958,
+      "elevation": 26.0,
+      "type": "SA"
+    },
+    {
+      "stn": 544,
+      "name": "전곡항",
+      "latitude": 37.18565,
+      "longitude": 126.6544,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 545,
+      "name": "안산",
+      "latitude": 37.28103,
+      "longitude": 126.83848,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 546,
+      "name": "경기광주",
+      "latitude": 37.43529,
+      "longitude": 127.2592,
+      "elevation": 123.0,
+      "type": "SA"
+    },
+    {
+      "stn": 547,
+      "name": "양동",
+      "latitude": 37.41593,
+      "longitude": 127.75488,
+      "elevation": 109.0,
+      "type": "SA"
+    },
+    {
+      "stn": 548,
+      "name": "여주",
+      "latitude": 37.26883,
+      "longitude": 127.63956,
+      "elevation": 119.0,
+      "type": "SA"
+    },
+    {
+      "stn": 549,
+      "name": "용인",
+      "latitude": 37.27011,
+      "longitude": 127.22178,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 550,
+      "name": "오산",
+      "latitude": 37.1693,
+      "longitude": 127.05271,
+      "elevation": 35.0,
+      "type": "SA"
+    },
+    {
+      "stn": 551,
+      "name": "평택",
+      "latitude": 36.98769,
+      "longitude": 127.10879,
+      "elevation": 27.0,
+      "type": "SA"
+    },
+    {
+      "stn": 552,
+      "name": "김화",
+      "latitude": 38.23153,
+      "longitude": 127.38937,
+      "elevation": 230.0,
+      "type": "SA"
+    },
+    {
+      "stn": 553,
+      "name": "죽정",
+      "latitude": 38.45697,
+      "longitude": 128.41794,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 554,
+      "name": "미시령",
+      "latitude": 38.21439,
+      "longitude": 128.43713,
+      "elevation": 772.0,
+      "type": "SA"
+    },
+    {
+      "stn": 555,
+      "name": "화천",
+      "latitude": 38.08371,
+      "longitude": 127.69062,
+      "elevation": 109.0,
+      "type": "SA"
+    },
+    {
+      "stn": 556,
+      "name": "양구",
+      "latitude": 38.09799,
+      "longitude": 127.98527,
+      "elevation": 188.0,
+      "type": "SA"
+    },
+    {
+      "stn": 557,
+      "name": "기린",
+      "latitude": 37.9537,
+      "longitude": 128.31388,
+      "elevation": 292.0,
+      "type": "SA"
+    },
+    {
+      "stn": 558,
+      "name": "팔봉",
+      "latitude": 37.68614,
+      "longitude": 127.70066,
+      "elevation": 95.0,
+      "type": "SA"
+    },
+    {
+      "stn": 559,
+      "name": "내면",
+      "latitude": 37.77805,
+      "longitude": 128.39728,
+      "elevation": 575.0,
+      "type": "SA"
+    },
+    {
+      "stn": 560,
+      "name": "진부",
+      "latitude": 37.64794,
+      "longitude": 128.56447,
+      "elevation": 541.0,
+      "type": "SA"
+    },
+    {
+      "stn": 561,
+      "name": "청일",
+      "latitude": 37.58219,
+      "longitude": 128.15275,
+      "elevation": 221.0,
+      "type": "SA"
+    },
+    {
+      "stn": 563,
+      "name": "북평",
+      "latitude": 37.46356,
+      "longitude": 128.6828,
+      "elevation": 363.0,
+      "type": "SA"
+    },
+    {
+      "stn": 565,
+      "name": "시흥",
+      "latitude": 37.39154,
+      "longitude": 126.77795,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 566,
+      "name": "연곡",
+      "latitude": 37.85155,
+      "longitude": 128.81924,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 567,
+      "name": "적성",
+      "latitude": 37.95332,
+      "longitude": 126.93176,
+      "elevation": 71.0,
+      "type": "SA"
+    },
+    {
+      "stn": 568,
+      "name": "일동",
+      "latitude": 37.95875,
+      "longitude": 127.31349,
+      "elevation": 142.0,
+      "type": "SA"
+    },
+    {
+      "stn": 569,
+      "name": "구리",
+      "latitude": 37.58224,
+      "longitude": 127.15698,
+      "elevation": 27.0,
+      "type": "SA"
+    },
+    {
+      "stn": 570,
+      "name": "금곡",
+      "latitude": 37.6232,
+      "longitude": 126.64233,
+      "elevation": 34.0,
+      "type": "SA"
+    },
+    {
+      "stn": 571,
+      "name": "화성",
+      "latitude": 37.19525,
+      "longitude": 126.82094,
+      "elevation": 45.0,
+      "type": "SA"
+    },
+    {
+      "stn": 572,
+      "name": "성남",
+      "latitude": 37.42093,
+      "longitude": 127.12476,
+      "elevation": 29.0,
+      "type": "SA"
+    },
+    {
+      "stn": 573,
+      "name": "청운",
+      "latitude": 37.55821,
+      "longitude": 127.71352,
+      "elevation": 120.0,
+      "type": "SA"
+    },
+    {
+      "stn": 574,
+      "name": "대신",
+      "latitude": 37.3694,
+      "longitude": 127.58711,
+      "elevation": 37.0,
+      "type": "SA"
+    },
+    {
+      "stn": 575,
+      "name": "용인이동",
+      "latitude": 37.1058,
+      "longitude": 127.18766,
+      "elevation": 51.0,
+      "type": "SA"
+    },
+    {
+      "stn": 576,
+      "name": "백암",
+      "latitude": 37.12966,
+      "longitude": 127.36632,
+      "elevation": 111.0,
+      "type": "SA"
+    },
+    {
+      "stn": 577,
+      "name": "장봉도",
+      "latitude": 37.53347,
+      "longitude": 126.33659,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 578,
+      "name": "호도",
+      "latitude": 36.3012,
+      "longitude": 126.26628,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 579,
+      "name": "하장",
+      "latitude": 37.36684,
+      "longitude": 128.9133,
+      "elevation": 607.0,
+      "type": "SA"
+    },
+    {
+      "stn": 580,
+      "name": "옥계",
+      "latitude": 37.61345,
+      "longitude": 129.02888,
+      "elevation": 58.0,
+      "type": "SA"
+    },
+    {
+      "stn": 581,
+      "name": "상동",
+      "latitude": 37.11663,
+      "longitude": 128.77441,
+      "elevation": 422.0,
+      "type": "SA"
+    },
+    {
+      "stn": 582,
+      "name": "신림",
+      "latitude": 37.23146,
+      "longitude": 128.07993,
+      "elevation": 328.0,
+      "type": "SA"
+    },
+    {
+      "stn": 583,
+      "name": "안흥",
+      "latitude": 37.46463,
+      "longitude": 128.1551,
+      "elevation": 535.0,
+      "type": "SA"
+    },
+    {
+      "stn": 585,
+      "name": "신남",
+      "latitude": 37.95996,
+      "longitude": 128.0742,
+      "elevation": 236.0,
+      "type": "SA"
+    },
+    {
+      "stn": 586,
+      "name": "북산",
+      "latitude": 38.03209,
+      "longitude": 127.87694,
+      "elevation": 226.0,
+      "type": "SA"
+    },
+    {
+      "stn": 587,
+      "name": "방산",
+      "latitude": 38.22642,
+      "longitude": 127.95329,
+      "elevation": 305.0,
+      "type": "SA"
+    },
+    {
+      "stn": 588,
+      "name": "남산",
+      "latitude": 37.79066,
+      "longitude": 127.64289,
+      "elevation": 84.0,
+      "type": "SA"
+    },
+    {
+      "stn": 589,
+      "name": "고양고봉",
+      "latitude": 37.70236,
+      "longitude": 126.79026,
+      "elevation": 59.0,
+      "type": "SA"
+    },
+    {
+      "stn": 590,
+      "name": "과천",
+      "latitude": 37.44028,
+      "longitude": 127.00249,
+      "elevation": 47.0,
+      "type": "SA"
+    },
+    {
+      "stn": 591,
+      "name": "치악산",
+      "latitude": 37.41554,
+      "longitude": 128.05047,
+      "elevation": 268.0,
+      "type": "SA"
+    },
+    {
+      "stn": 592,
+      "name": "부론",
+      "latitude": 37.23162,
+      "longitude": 127.74866,
+      "elevation": 53.0,
+      "type": "SA"
+    },
+    {
+      "stn": 593,
+      "name": "양양영덕",
+      "latitude": 38.00731,
+      "longitude": 128.54069,
+      "elevation": 128.0,
+      "type": "SA"
+    },
+    {
+      "stn": 594,
+      "name": "서화",
+      "latitude": 38.2533,
+      "longitude": 128.21,
+      "elevation": 316.0,
+      "type": "SA"
+    },
+    {
+      "stn": 595,
+      "name": "진부령",
+      "latitude": 38.26414,
+      "longitude": 128.37415,
+      "elevation": 587.0,
+      "type": "SA"
+    },
+    {
+      "stn": 596,
+      "name": "오색",
+      "latitude": 38.07699,
+      "longitude": 128.49325,
+      "elevation": 241.0,
+      "type": "SA"
+    },
+    {
+      "stn": 597,
+      "name": "대화",
+      "latitude": 37.54548,
+      "longitude": 128.44108,
+      "elevation": 562.0,
+      "type": "SA"
+    },
+    {
+      "stn": 598,
+      "name": "양주",
+      "latitude": 37.83118,
+      "longitude": 126.9905,
+      "elevation": 88.0,
+      "type": "SA"
+    },
+    {
+      "stn": 599,
+      "name": "광릉",
+      "latitude": 37.76172,
+      "longitude": 127.16977,
+      "elevation": 106.0,
+      "type": "SA"
+    },
+    {
+      "stn": 600,
+      "name": "금왕",
+      "latitude": 36.97369,
+      "longitude": 127.58973,
+      "elevation": 132.0,
+      "type": "SA"
+    },
+    {
+      "stn": 601,
+      "name": "단양",
+      "latitude": 37.00204,
+      "longitude": 128.34687,
+      "elevation": 147.0,
+      "type": "SA"
+    },
+    {
+      "stn": 602,
+      "name": "진천",
+      "latitude": 36.86338,
+      "longitude": 127.46231,
+      "elevation": 68.0,
+      "type": "SA"
+    },
+    {
+      "stn": 603,
+      "name": "괴산",
+      "latitude": 36.81612,
+      "longitude": 127.77758,
+      "elevation": 120.0,
+      "type": "SA"
+    },
+    {
+      "stn": 604,
+      "name": "옥천",
+      "latitude": 36.29995,
+      "longitude": 127.59654,
+      "elevation": 118.0,
+      "type": "SA"
+    },
+    {
+      "stn": 605,
+      "name": "영동",
+      "latitude": 36.16,
+      "longitude": 127.755,
+      "elevation": 143.0,
+      "type": "SA"
+    },
+    {
+      "stn": 606,
+      "name": "대산",
+      "latitude": 37.01061,
+      "longitude": 126.38808,
+      "elevation": 23.0,
+      "type": "SA"
+    },
+    {
+      "stn": 607,
+      "name": "근흥",
+      "latitude": 36.67309,
+      "longitude": 126.13541,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 609,
+      "name": "삽시도",
+      "latitude": 36.33796,
+      "longitude": 126.35623,
+      "elevation": 40.0,
+      "type": "SA"
+    },
+    {
+      "stn": 610,
+      "name": "홍성죽도",
+      "latitude": 36.52003,
+      "longitude": 126.44237,
+      "elevation": 17.0,
+      "type": "SA"
+    },
+    {
+      "stn": 611,
+      "name": "세종연서",
+      "latitude": 36.56667,
+      "longitude": 127.28056,
+      "elevation": 51.0,
+      "type": "SA"
+    },
+    {
+      "stn": 612,
+      "name": "공주",
+      "latitude": 36.48284,
+      "longitude": 127.13646,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 614,
+      "name": "서천",
+      "latitude": 36.06248,
+      "longitude": 126.70411,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 615,
+      "name": "논산",
+      "latitude": 36.21164,
+      "longitude": 127.10815,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 616,
+      "name": "당진",
+      "latitude": 36.88936,
+      "longitude": 126.61739,
+      "elevation": 52.0,
+      "type": "SA"
+    },
+    {
+      "stn": 617,
+      "name": "직산",
+      "latitude": 36.89056,
+      "longitude": 127.14556,
+      "elevation": 27.0,
+      "type": "SA"
+    },
+    {
+      "stn": 618,
+      "name": "청양",
+      "latitude": 36.42371,
+      "longitude": 126.77906,
+      "elevation": 99.0,
+      "type": "SA"
+    },
+    {
+      "stn": 619,
+      "name": "음성",
+      "latitude": 36.92297,
+      "longitude": 127.70241,
+      "elevation": 133.0,
+      "type": "SA"
+    },
+    {
+      "stn": 620,
+      "name": "엄정",
+      "latitude": 37.07371,
+      "longitude": 127.90353,
+      "elevation": 65.0,
+      "type": "SA"
+    },
+    {
+      "stn": 621,
+      "name": "수산",
+      "latitude": 36.97325,
+      "longitude": 128.21421,
+      "elevation": 148.0,
+      "type": "SA"
+    },
+    {
+      "stn": 622,
+      "name": "수안보",
+      "latitude": 36.83909,
+      "longitude": 128.00791,
+      "elevation": 228.0,
+      "type": "SA"
+    },
+    {
+      "stn": 623,
+      "name": "증평",
+      "latitude": 36.7956,
+      "longitude": 127.562,
+      "elevation": 75.0,
+      "type": "SA"
+    },
+    {
+      "stn": 624,
+      "name": "상당",
+      "latitude": 36.62436,
+      "longitude": 127.6571,
+      "elevation": 224.0,
+      "type": "SA"
+    },
+    {
+      "stn": 625,
+      "name": "속리산",
+      "latitude": 36.51649,
+      "longitude": 127.81557,
+      "elevation": 324.0,
+      "type": "SA"
+    },
+    {
+      "stn": 626,
+      "name": "옥천청산",
+      "latitude": 36.35294,
+      "longitude": 127.82157,
+      "elevation": 121.0,
+      "type": "SA"
+    },
+    {
+      "stn": 627,
+      "name": "태안",
+      "latitude": 36.754,
+      "longitude": 126.32952,
+      "elevation": 15.0,
+      "type": "SA"
+    },
+    {
+      "stn": 628,
+      "name": "예산",
+      "latitude": 36.73925,
+      "longitude": 126.8199,
+      "elevation": 29.0,
+      "type": "SA"
+    },
+    {
+      "stn": 629,
+      "name": "세종전의",
+      "latitude": 36.69076,
+      "longitude": 127.20047,
+      "elevation": 85.0,
+      "type": "SA"
+    },
+    {
+      "stn": 630,
+      "name": "노은",
+      "latitude": 37.04566,
+      "longitude": 127.79968,
+      "elevation": 109.0,
+      "type": "SA"
+    },
+    {
+      "stn": 631,
+      "name": "송도",
+      "latitude": 37.34775,
+      "longitude": 126.61535,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 632,
+      "name": "유구",
+      "latitude": 36.54056,
+      "longitude": 126.94722,
+      "elevation": 58.0,
+      "type": "SA"
+    },
+    {
+      "stn": 633,
+      "name": "정안",
+      "latitude": 36.55114,
+      "longitude": 127.09383,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 634,
+      "name": "아산",
+      "latitude": 36.84578,
+      "longitude": 126.86536,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 635,
+      "name": "양화",
+      "latitude": 36.1319,
+      "longitude": 126.86024,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 636,
+      "name": "계룡",
+      "latitude": 36.3132,
+      "longitude": 127.2407,
+      "elevation": 132.0,
+      "type": "SA"
+    },
+    {
+      "stn": 637,
+      "name": "신평",
+      "latitude": 36.87895,
+      "longitude": 126.82381,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 638,
+      "name": "영춘",
+      "latitude": 37.07778,
+      "longitude": 128.49361,
+      "elevation": 243.0,
+      "type": "SA"
+    },
+    {
+      "stn": 639,
+      "name": "덕산",
+      "latitude": 36.90433,
+      "longitude": 128.14564,
+      "elevation": 283.0,
+      "type": "SA"
+    },
+    {
+      "stn": 640,
+      "name": "청천",
+      "latitude": 36.67111,
+      "longitude": 127.86527,
+      "elevation": 226.0,
+      "type": "SA"
+    },
+    {
+      "stn": 641,
+      "name": "가덕",
+      "latitude": 36.5461,
+      "longitude": 127.52388,
+      "elevation": 79.0,
+      "type": "SA"
+    },
+    {
+      "stn": 642,
+      "name": "오월드",
+      "latitude": 36.29129,
+      "longitude": 127.39586,
+      "elevation": 149.0,
+      "type": "SA"
+    },
+    {
+      "stn": 643,
+      "name": "세천",
+      "latitude": 36.34019,
+      "longitude": 127.49378,
+      "elevation": 91.0,
+      "type": "SA"
+    },
+    {
+      "stn": 644,
+      "name": "연무",
+      "latitude": 36.13662,
+      "longitude": 127.09004,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 645,
+      "name": "서부",
+      "latitude": 36.57887,
+      "longitude": 126.51099,
+      "elevation": 17.0,
+      "type": "SA"
+    },
+    {
+      "stn": 646,
+      "name": "춘장대",
+      "latitude": 36.17406,
+      "longitude": 126.52845,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 647,
+      "name": "가곡",
+      "latitude": 36.12474,
+      "longitude": 127.68507,
+      "elevation": 118.0,
+      "type": "SA"
+    },
+    {
+      "stn": 648,
+      "name": "장동",
+      "latitude": 36.41347,
+      "longitude": 127.43821,
+      "elevation": 100.0,
+      "type": "SA"
+    },
+    {
+      "stn": 649,
+      "name": "부평",
+      "latitude": 37.47223,
+      "longitude": 126.75072,
+      "elevation": 26.0,
+      "type": "SA"
+    },
+    {
+      "stn": 650,
+      "name": "양지",
+      "latitude": 38.25091,
+      "longitude": 127.27141,
+      "elevation": 187.0,
+      "type": "SA"
+    },
+    {
+      "stn": 651,
+      "name": "외촌",
+      "latitude": 38.27717,
+      "longitude": 127.2057,
+      "elevation": 216.0,
+      "type": "SA"
+    },
+    {
+      "stn": 652,
+      "name": "연천청산",
+      "latitude": 37.98998,
+      "longitude": 127.07267,
+      "elevation": 38.0,
+      "type": "SA"
+    },
+    {
+      "stn": 654,
+      "name": "자월도",
+      "latitude": 37.25404,
+      "longitude": 126.30761,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 655,
+      "name": "소청도",
+      "latitude": 37.76024,
+      "longitude": 124.72912,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 656,
+      "name": "볼음도",
+      "latitude": 37.6873,
+      "longitude": 126.19342,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 657,
+      "name": "대천항",
+      "latitude": 36.32435,
+      "longitude": 126.50213,
+      "elevation": 32.0,
+      "type": "SA"
+    },
+    {
+      "stn": 658,
+      "name": "만리포",
+      "latitude": 36.77041,
+      "longitude": 126.11343,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 659,
+      "name": "계룡산",
+      "latitude": 36.343,
+      "longitude": 127.2057,
+      "elevation": 832.0,
+      "type": "SA"
+    },
+    {
+      "stn": 660,
+      "name": "면온",
+      "latitude": 37.56197,
+      "longitude": 128.37762,
+      "elevation": 533.0,
+      "type": "SA"
+    },
+    {
+      "stn": 661,
+      "name": "현내",
+      "latitude": 38.54251,
+      "longitude": 128.40191,
+      "elevation": 5.0,
+      "type": "SA"
+    },
+    {
+      "stn": 662,
+      "name": "승봉도",
+      "latitude": 37.17064,
+      "longitude": 126.29695,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 663,
+      "name": "목덕도",
+      "latitude": 36.92863,
+      "longitude": 125.78691,
+      "elevation": 63.0,
+      "type": "SA"
+    },
+    {
+      "stn": 664,
+      "name": "영흥도",
+      "latitude": 37.22468,
+      "longitude": 126.45838,
+      "elevation": 18.0,
+      "type": "SA"
+    },
+    {
+      "stn": 665,
+      "name": "무의도",
+      "latitude": 37.39043,
+      "longitude": 126.42521,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 666,
+      "name": "안도",
+      "latitude": 36.95872,
+      "longitude": 126.16832,
+      "elevation": 32.0,
+      "type": "SA"
+    },
+    {
+      "stn": 667,
+      "name": "옹도",
+      "latitude": 36.6476,
+      "longitude": 126.0093,
+      "elevation": 58.0,
+      "type": "SA"
+    },
+    {
+      "stn": 669,
+      "name": "외연도",
+      "latitude": 36.2292,
+      "longitude": 126.07583,
+      "elevation": 18.0,
+      "type": "SA"
+    },
+    {
+      "stn": 670,
+      "name": "양양",
+      "latitude": 38.08874,
+      "longitude": 128.62954,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 671,
+      "name": "속초조양",
+      "latitude": 38.1922,
+      "longitude": 128.57608,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 672,
+      "name": "상하",
+      "latitude": 35.44236,
+      "longitude": 126.48835,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 673,
+      "name": "진영",
+      "latitude": 35.28223,
+      "longitude": 128.7175,
+      "elevation": 21.0,
+      "type": "SA"
+    },
+    {
+      "stn": 674,
+      "name": "사북",
+      "latitude": 37.21963,
+      "longitude": 128.82141,
+      "elevation": 822.0,
+      "type": "SA"
+    },
+    {
+      "stn": 675,
+      "name": "남이섬",
+      "latitude": 37.78978,
+      "longitude": 127.52769,
+      "elevation": 52.0,
+      "type": "SA"
+    },
+    {
+      "stn": 676,
+      "name": "위성센터",
+      "latitude": 36.9906,
+      "longitude": 127.42985,
+      "elevation": 144.0,
+      "type": "SA"
+    },
+    {
+      "stn": 677,
+      "name": "달방댐",
+      "latitude": 37.51728,
+      "longitude": 129.0213,
+      "elevation": 120.0,
+      "type": "SA"
+    },
+    {
+      "stn": 678,
+      "name": "강릉성산",
+      "latitude": 37.72485,
+      "longitude": 128.77862,
+      "elevation": 456.0,
+      "type": "SA"
+    },
+    {
+      "stn": 679,
+      "name": "강릉왕산",
+      "latitude": 37.61045,
+      "longitude": 128.77297,
+      "elevation": 687.0,
+      "type": "SA"
+    },
+    {
+      "stn": 680,
+      "name": "평화",
+      "latitude": 38.21277,
+      "longitude": 127.84468,
+      "elevation": 231.0,
+      "type": "SA"
+    },
+    {
+      "stn": 681,
+      "name": "간동",
+      "latitude": 38.0512,
+      "longitude": 127.79064,
+      "elevation": 201.0,
+      "type": "SA"
+    },
+    {
+      "stn": 682,
+      "name": "임남",
+      "latitude": 38.28317,
+      "longitude": 127.86251,
+      "elevation": 1062.0,
+      "type": "SA"
+    },
+    {
+      "stn": 687,
+      "name": "석곡",
+      "latitude": 35.126189,
+      "longitude": 127.25286,
+      "elevation": 62.0,
+      "type": "SA"
+    },
+    {
+      "stn": 688,
+      "name": "봉산",
+      "latitude": 35.26878,
+      "longitude": 126.93914,
+      "elevation": 31.0,
+      "type": "SA"
+    },
+    {
+      "stn": 689,
+      "name": "광주남구",
+      "latitude": 35.10082,
+      "longitude": 126.89853,
+      "elevation": 73.0,
+      "type": "SA"
+    },
+    {
+      "stn": 690,
+      "name": "풍산",
+      "latitude": 35.33624,
+      "longitude": 127.13921,
+      "elevation": 98.0,
+      "type": "SA"
+    },
+    {
+      "stn": 691,
+      "name": "정산",
+      "latitude": 36.38617,
+      "longitude": 126.95652,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 692,
+      "name": "백학",
+      "latitude": 38.0404,
+      "longitude": 126.9245,
+      "elevation": 33.0,
+      "type": "SA"
+    },
+    {
+      "stn": 694,
+      "name": "원효봉",
+      "latitude": 36.70435,
+      "longitude": 126.60936,
+      "elevation": 677.0,
+      "type": "SA"
+    },
+    {
+      "stn": 695,
+      "name": "광덕산",
+      "latitude": 38.11619,
+      "longitude": 127.43197,
+      "elevation": 1050.0,
+      "type": "SA"
+    },
+    {
+      "stn": 696,
+      "name": "신기",
+      "latitude": 37.34661,
+      "longitude": 129.08614,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 697,
+      "name": "서거차도",
+      "latitude": 34.25058,
+      "longitude": 125.91829,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 698,
+      "name": "해제",
+      "latitude": 35.09385,
+      "longitude": 126.28509,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 699,
+      "name": "무안",
+      "latitude": 34.98378,
+      "longitude": 126.46108,
+      "elevation": 38.0,
+      "type": "SA"
+    },
+    {
+      "stn": 700,
+      "name": "어청도",
+      "latitude": 36.12508,
+      "longitude": 125.9682,
+      "elevation": 59.0,
+      "type": "SA"
+    },
+    {
+      "stn": 701,
+      "name": "무주",
+      "latitude": 36.00168,
+      "longitude": 127.66836,
+      "elevation": 212.0,
+      "type": "SA"
+    },
+    {
+      "stn": 702,
+      "name": "익산",
+      "latitude": 35.93807,
+      "longitude": 126.99252,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 703,
+      "name": "진안",
+      "latitude": 35.76036,
+      "longitude": 127.43743,
+      "elevation": 354.0,
+      "type": "SA"
+    },
+    {
+      "stn": 704,
+      "name": "변산",
+      "latitude": 35.62095,
+      "longitude": 126.47755,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 706,
+      "name": "담양",
+      "latitude": 35.31021,
+      "longitude": 126.97266,
+      "elevation": 45.0,
+      "type": "SA"
+    },
+    {
+      "stn": 707,
+      "name": "지도",
+      "latitude": 35.05796,
+      "longitude": 126.20839,
+      "elevation": 34.0,
+      "type": "SA"
+    },
+    {
+      "stn": 708,
+      "name": "광산",
+      "latitude": 35.12886,
+      "longitude": 126.74524,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 709,
+      "name": "구례",
+      "latitude": 35.20808,
+      "longitude": 127.49355,
+      "elevation": 27.0,
+      "type": "SA"
+    },
+    {
+      "stn": 710,
+      "name": "나주",
+      "latitude": 35.02504,
+      "longitude": 126.74397,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 711,
+      "name": "이양",
+      "latitude": 34.89711,
+      "longitude": 126.9898,
+      "elevation": 77.0,
+      "type": "SA"
+    },
+    {
+      "stn": 712,
+      "name": "순천시",
+      "latitude": 34.90351,
+      "longitude": 127.51927,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 713,
+      "name": "광양읍",
+      "latitude": 34.97507,
+      "longitude": 127.58259,
+      "elevation": 16.0,
+      "type": "SA"
+    },
+    {
+      "stn": 714,
+      "name": "자은도",
+      "latitude": 34.87909,
+      "longitude": 126.02868,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 716,
+      "name": "하의도",
+      "latitude": 34.63066,
+      "longitude": 126.03198,
+      "elevation": 3.0,
+      "type": "SA"
+    },
+    {
+      "stn": 717,
+      "name": "의신",
+      "latitude": 34.42749,
+      "longitude": 126.30976,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 718,
+      "name": "상조도",
+      "latitude": 34.33303,
+      "longitude": 126.03646,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 719,
+      "name": "선유도",
+      "latitude": 35.8088,
+      "longitude": 126.3977,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 720,
+      "name": "보길도",
+      "latitude": 34.16215,
+      "longitude": 126.55508,
+      "elevation": 15.0,
+      "type": "SA"
+    },
+    {
+      "stn": 721,
+      "name": "금일",
+      "latitude": 34.33904,
+      "longitude": 127.02825,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 722,
+      "name": "조선대",
+      "latitude": 35.13681,
+      "longitude": 126.92875,
+      "elevation": 111.0,
+      "type": "SA"
+    },
+    {
+      "stn": 723,
+      "name": "거문도",
+      "latitude": 34.02792,
+      "longitude": 127.30898,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 724,
+      "name": "추자도",
+      "latitude": 33.95783,
+      "longitude": 126.30157,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 725,
+      "name": "우도",
+      "latitude": 33.52289,
+      "longitude": 126.95414,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 726,
+      "name": "마라도",
+      "latitude": 33.12206,
+      "longitude": 126.26786,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 727,
+      "name": "유수암",
+      "latitude": 33.40986,
+      "longitude": 126.39293,
+      "elevation": 425.0,
+      "type": "SA"
+    },
+    {
+      "stn": 730,
+      "name": "장성",
+      "latitude": 35.2794,
+      "longitude": 126.7611,
+      "elevation": 44.0,
+      "type": "SA"
+    },
+    {
+      "stn": 731,
+      "name": "영암",
+      "latitude": 34.81666,
+      "longitude": 126.68634,
+      "elevation": 5.0,
+      "type": "SA"
+    },
+    {
+      "stn": 732,
+      "name": "보성",
+      "latitude": 34.76192,
+      "longitude": 127.09209,
+      "elevation": 146.0,
+      "type": "SA"
+    },
+    {
+      "stn": 733,
+      "name": "함라",
+      "latitude": 36.0461,
+      "longitude": 126.8917,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 734,
+      "name": "완주",
+      "latitude": 35.98551,
+      "longitude": 127.24573,
+      "elevation": 64.0,
+      "type": "SA"
+    },
+    {
+      "stn": 735,
+      "name": "덕유산",
+      "latitude": 35.89424,
+      "longitude": 127.77306,
+      "elevation": 660.0,
+      "type": "SA"
+    },
+    {
+      "stn": 736,
+      "name": "진봉",
+      "latitude": 35.84679,
+      "longitude": 126.78401,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 737,
+      "name": "김제",
+      "latitude": 35.80905,
+      "longitude": 126.87765,
+      "elevation": 55.0,
+      "type": "SA"
+    },
+    {
+      "stn": 738,
+      "name": "줄포",
+      "latitude": 35.57948,
+      "longitude": 126.67388,
+      "elevation": 16.0,
+      "type": "SA"
+    },
+    {
+      "stn": 739,
+      "name": "심원",
+      "latitude": 35.52254,
+      "longitude": 126.54668,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 741,
+      "name": "화순",
+      "latitude": 35.05671,
+      "longitude": 126.98515,
+      "elevation": 95.0,
+      "type": "SA"
+    },
+    {
+      "stn": 742,
+      "name": "운남",
+      "latitude": 34.93889,
+      "longitude": 126.33064,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 743,
+      "name": "비금",
+      "latitude": 34.77258,
+      "longitude": 125.94688,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 744,
+      "name": "산이",
+      "latitude": 34.67254,
+      "longitude": 126.43646,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 745,
+      "name": "성전",
+      "latitude": 34.68504,
+      "longitude": 126.72554,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 746,
+      "name": "땅끝",
+      "latitude": 34.38184,
+      "longitude": 126.5159,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 747,
+      "name": "청산도",
+      "latitude": 34.18292,
+      "longitude": 126.85801,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 748,
+      "name": "벌교",
+      "latitude": 34.83694,
+      "longitude": 127.3631,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 749,
+      "name": "도양",
+      "latitude": 34.53471,
+      "longitude": 127.12715,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 750,
+      "name": "백야",
+      "latitude": 34.62781,
+      "longitude": 127.63568,
+      "elevation": 23.0,
+      "type": "SA"
+    },
+    {
+      "stn": 751,
+      "name": "와산",
+      "latitude": 33.47934,
+      "longitude": 126.69387,
+      "elevation": 248.0,
+      "type": "SA"
+    },
+    {
+      "stn": 752,
+      "name": "서광",
+      "latitude": 33.30456,
+      "longitude": 126.30599,
+      "elevation": 188.0,
+      "type": "SA"
+    },
+    {
+      "stn": 753,
+      "name": "어리목",
+      "latitude": 33.39304,
+      "longitude": 126.4959,
+      "elevation": 968.0,
+      "type": "SA"
+    },
+    {
+      "stn": 754,
+      "name": "함평",
+      "latitude": 35.06037,
+      "longitude": 126.52732,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 755,
+      "name": "백아면",
+      "latitude": 35.15959,
+      "longitude": 127.08534,
+      "elevation": 187.0,
+      "type": "SA"
+    },
+    {
+      "stn": 756,
+      "name": "위도",
+      "latitude": 35.60152,
+      "longitude": 126.28199,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 757,
+      "name": "진안주천",
+      "latitude": 35.97436,
+      "longitude": 127.43596,
+      "elevation": 270.0,
+      "type": "SA"
+    },
+    {
+      "stn": 758,
+      "name": "동향",
+      "latitude": 35.83521,
+      "longitude": 127.57117,
+      "elevation": 321.0,
+      "type": "SA"
+    },
+    {
+      "stn": 759,
+      "name": "뱀사골",
+      "latitude": 35.37162,
+      "longitude": 127.57826,
+      "elevation": 479.0,
+      "type": "SA"
+    },
+    {
+      "stn": 760,
+      "name": "복흥",
+      "latitude": 35.42739,
+      "longitude": 126.9327,
+      "elevation": 286.0,
+      "type": "SA"
+    },
+    {
+      "stn": 761,
+      "name": "태인",
+      "latitude": 35.65081,
+      "longitude": 126.93462,
+      "elevation": 15.0,
+      "type": "SA"
+    },
+    {
+      "stn": 762,
+      "name": "임실강진",
+      "latitude": 35.55169,
+      "longitude": 127.18695,
+      "elevation": 147.0,
+      "type": "SA"
+    },
+    {
+      "stn": 763,
+      "name": "여산",
+      "latitude": 36.0592,
+      "longitude": 127.062,
+      "elevation": 38.0,
+      "type": "SA"
+    },
+    {
+      "stn": 764,
+      "name": "신덕",
+      "latitude": 35.67359,
+      "longitude": 127.14143,
+      "elevation": 212.0,
+      "type": "SA"
+    },
+    {
+      "stn": 765,
+      "name": "복내",
+      "latitude": 34.89234,
+      "longitude": 127.13448,
+      "elevation": 110.0,
+      "type": "SA"
+    },
+    {
+      "stn": 766,
+      "name": "여수산단",
+      "latitude": 34.84946,
+      "longitude": 127.71496,
+      "elevation": 79.0,
+      "type": "SA"
+    },
+    {
+      "stn": 767,
+      "name": "포두",
+      "latitude": 34.58853,
+      "longitude": 127.39745,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 768,
+      "name": "곡성",
+      "latitude": 35.28886,
+      "longitude": 127.28531,
+      "elevation": 100.0,
+      "type": "SA"
+    },
+    {
+      "stn": 769,
+      "name": "염산",
+      "latitude": 35.19932,
+      "longitude": 126.38336,
+      "elevation": 5.0,
+      "type": "SA"
+    },
+    {
+      "stn": 770,
+      "name": "다도",
+      "latitude": 34.92863,
+      "longitude": 126.82001,
+      "elevation": 99.0,
+      "type": "SA"
+    },
+    {
+      "stn": 771,
+      "name": "안좌",
+      "latitude": 34.72693,
+      "longitude": 126.14463,
+      "elevation": 3.0,
+      "type": "SA"
+    },
+    {
+      "stn": 772,
+      "name": "수유",
+      "latitude": 34.53208,
+      "longitude": 126.23964,
+      "elevation": 1.0,
+      "type": "SA"
+    },
+    {
+      "stn": 773,
+      "name": "학산",
+      "latitude": 34.7085,
+      "longitude": 126.63593,
+      "elevation": 72.0,
+      "type": "SA"
+    },
+    {
+      "stn": 774,
+      "name": "전남도청",
+      "latitude": 34.81747,
+      "longitude": 126.46618,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 775,
+      "name": "월야",
+      "latitude": 35.17776,
+      "longitude": 126.63912,
+      "elevation": 39.0,
+      "type": "SA"
+    },
+    {
+      "stn": 776,
+      "name": "현산",
+      "latitude": 34.45996,
+      "longitude": 126.5571,
+      "elevation": 17.0,
+      "type": "SA"
+    },
+    {
+      "stn": 777,
+      "name": "관산",
+      "latitude": 34.55633,
+      "longitude": 126.93462,
+      "elevation": 37.0,
+      "type": "SA"
+    },
+    {
+      "stn": 778,
+      "name": "유치",
+      "latitude": 34.79594,
+      "longitude": 126.8218,
+      "elevation": 96.0,
+      "type": "SA"
+    },
+    {
+      "stn": 779,
+      "name": "한림",
+      "latitude": 33.39268,
+      "longitude": 126.25809,
+      "elevation": 39.0,
+      "type": "SA"
+    },
+    {
+      "stn": 780,
+      "name": "제주남원",
+      "latitude": 33.27718,
+      "longitude": 126.70438,
+      "elevation": 26.0,
+      "type": "SA"
+    },
+    {
+      "stn": 781,
+      "name": "구좌",
+      "latitude": 33.5199,
+      "longitude": 126.8777,
+      "elevation": 17.0,
+      "type": "SA"
+    },
+    {
+      "stn": 782,
+      "name": "성판악",
+      "latitude": 33.38514,
+      "longitude": 126.6194,
+      "elevation": 760.0,
+      "type": "SA"
+    },
+    {
+      "stn": 783,
+      "name": "과기원",
+      "latitude": 35.23027,
+      "longitude": 126.84077,
+      "elevation": 31.0,
+      "type": "SA"
+    },
+    {
+      "stn": 784,
+      "name": "시종",
+      "latitude": 34.87718,
+      "longitude": 126.61258,
+      "elevation": 22.0,
+      "type": "SA"
+    },
+    {
+      "stn": 785,
+      "name": "북일",
+      "latitude": 34.46383,
+      "longitude": 126.6763,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 786,
+      "name": "돌산",
+      "latitude": 34.63811,
+      "longitude": 127.77409,
+      "elevation": 17.0,
+      "type": "SA"
+    },
+    {
+      "stn": 787,
+      "name": "도화",
+      "latitude": 34.50672,
+      "longitude": 127.31716,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 788,
+      "name": "풍암",
+      "latitude": 35.13159,
+      "longitude": 126.88132,
+      "elevation": 65.0,
+      "type": "SA"
+    },
+    {
+      "stn": 789,
+      "name": "압해도",
+      "latitude": 34.87643,
+      "longitude": 126.2929,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 790,
+      "name": "나로도",
+      "latitude": 34.53258,
+      "longitude": 127.46735,
+      "elevation": 135.0,
+      "type": "SA"
+    },
+    {
+      "stn": 791,
+      "name": "피아골",
+      "latitude": 35.26621,
+      "longitude": 127.58376,
+      "elevation": 410.0,
+      "type": "SA"
+    },
+    {
+      "stn": 792,
+      "name": "표선",
+      "latitude": 33.36302,
+      "longitude": 126.81839,
+      "elevation": 89.0,
+      "type": "SA"
+    },
+    {
+      "stn": 793,
+      "name": "대정",
+      "latitude": 33.24101,
+      "longitude": 126.22626,
+      "elevation": 3.0,
+      "type": "SA"
+    },
+    {
+      "stn": 794,
+      "name": "황전",
+      "latitude": 35.10066,
+      "longitude": 127.42739,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 795,
+      "name": "옥과",
+      "latitude": 35.27532,
+      "longitude": 127.13899,
+      "elevation": 87.0,
+      "type": "SA"
+    },
+    {
+      "stn": 796,
+      "name": "초도",
+      "latitude": 34.23775,
+      "longitude": 127.24476,
+      "elevation": 38.0,
+      "type": "SA"
+    },
+    {
+      "stn": 797,
+      "name": "하태도",
+      "latitude": 34.39498,
+      "longitude": 125.29953,
+      "elevation": 36.0,
+      "type": "SA"
+    },
+    {
+      "stn": 798,
+      "name": "홍도",
+      "latitude": 34.68551,
+      "longitude": 125.19236,
+      "elevation": 23.0,
+      "type": "SA"
+    },
+    {
+      "stn": 799,
+      "name": "낙월도",
+      "latitude": 35.20198,
+      "longitude": 126.13494,
+      "elevation": 19.0,
+      "type": "SA"
+    },
+    {
+      "stn": 800,
+      "name": "평해",
+      "latitude": 36.72566,
+      "longitude": 129.44368,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 801,
+      "name": "영양",
+      "latitude": 36.62497,
+      "longitude": 129.088,
+      "elevation": 214.0,
+      "type": "SA"
+    },
+    {
+      "stn": 802,
+      "name": "온정",
+      "latitude": 36.75743,
+      "longitude": 129.34008,
+      "elevation": 142.0,
+      "type": "SA"
+    },
+    {
+      "stn": 803,
+      "name": "옥산",
+      "latitude": 36.40637,
+      "longitude": 128.79902,
+      "elevation": 185.0,
+      "type": "SA"
+    },
+    {
+      "stn": 804,
+      "name": "청하",
+      "latitude": 36.19056,
+      "longitude": 129.33921,
+      "elevation": 37.0,
+      "type": "SA"
+    },
+    {
+      "stn": 805,
+      "name": "죽장",
+      "latitude": 36.17929,
+      "longitude": 129.09434,
+      "elevation": 227.0,
+      "type": "SA"
+    },
+    {
+      "stn": 806,
+      "name": "선산",
+      "latitude": 36.23336,
+      "longitude": 128.2903,
+      "elevation": 41.0,
+      "type": "SA"
+    },
+    {
+      "stn": 807,
+      "name": "의흥",
+      "latitude": 36.17966,
+      "longitude": 128.69318,
+      "elevation": 114.0,
+      "type": "SA"
+    },
+    {
+      "stn": 808,
+      "name": "호미곶",
+      "latitude": 36.07597,
+      "longitude": 129.56673,
+      "elevation": 11.0,
+      "type": "SA"
+    },
+    {
+      "stn": 809,
+      "name": "대덕",
+      "latitude": 35.93544,
+      "longitude": 127.97919,
+      "elevation": 205.0,
+      "type": "SA"
+    },
+    {
+      "stn": 810,
+      "name": "성주",
+      "latitude": 35.92552,
+      "longitude": 128.2985,
+      "elevation": 39.0,
+      "type": "SA"
+    },
+    {
+      "stn": 811,
+      "name": "황성",
+      "latitude": 35.86299,
+      "longitude": 129.20929,
+      "elevation": 32.0,
+      "type": "SA"
+    },
+    {
+      "stn": 812,
+      "name": "고령",
+      "latitude": 35.69603,
+      "longitude": 128.28214,
+      "elevation": 41.0,
+      "type": "SA"
+    },
+    {
+      "stn": 813,
+      "name": "청도",
+      "latitude": 35.65404,
+      "longitude": 128.73183,
+      "elevation": 78.0,
+      "type": "SA"
+    },
+    {
+      "stn": 814,
+      "name": "부석",
+      "latitude": 36.91831,
+      "longitude": 128.65623,
+      "elevation": 204.0,
+      "type": "SA"
+    },
+    {
+      "stn": 815,
+      "name": "예천",
+      "latitude": 36.65996,
+      "longitude": 128.46461,
+      "elevation": 102.0,
+      "type": "SA"
+    },
+    {
+      "stn": 816,
+      "name": "구룡포",
+      "latitude": 35.9831,
+      "longitude": 129.5475,
+      "elevation": 42.0,
+      "type": "SA"
+    },
+    {
+      "stn": 817,
+      "name": "수비",
+      "latitude": 36.78267,
+      "longitude": 129.22121,
+      "elevation": 381.0,
+      "type": "SA"
+    },
+    {
+      "stn": 818,
+      "name": "마성",
+      "latitude": 36.70781,
+      "longitude": 128.14792,
+      "elevation": 217.0,
+      "type": "SA"
+    },
+    {
+      "stn": 819,
+      "name": "예안",
+      "latitude": 36.65875,
+      "longitude": 128.88641,
+      "elevation": 203.0,
+      "type": "SA"
+    },
+    {
+      "stn": 820,
+      "name": "하회",
+      "latitude": 36.54819,
+      "longitude": 128.52665,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 821,
+      "name": "공성",
+      "latitude": 36.28187,
+      "longitude": 128.07393,
+      "elevation": 91.0,
+      "type": "SA"
+    },
+    {
+      "stn": 822,
+      "name": "김천",
+      "latitude": 36.11987,
+      "longitude": 128.1552,
+      "elevation": 79.0,
+      "type": "SA"
+    },
+    {
+      "stn": 823,
+      "name": "군위",
+      "latitude": 36.24934,
+      "longitude": 128.55577,
+      "elevation": 82.0,
+      "type": "SA"
+    },
+    {
+      "stn": 824,
+      "name": "가산",
+      "latitude": 36.0956,
+      "longitude": 128.50008,
+      "elevation": 115.0,
+      "type": "SA"
+    },
+    {
+      "stn": 825,
+      "name": "칠곡",
+      "latitude": 36.03977,
+      "longitude": 128.3813,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 826,
+      "name": "신녕",
+      "latitude": 36.04709,
+      "longitude": 128.79003,
+      "elevation": 131.0,
+      "type": "SA"
+    },
+    {
+      "stn": 827,
+      "name": "경산",
+      "latitude": 35.82425,
+      "longitude": 128.743,
+      "elevation": 61.0,
+      "type": "SA"
+    },
+    {
+      "stn": 828,
+      "name": "달성",
+      "latitude": 35.69018,
+      "longitude": 128.42384,
+      "elevation": 25.0,
+      "type": "SA"
+    },
+    {
+      "stn": 829,
+      "name": "외동",
+      "latitude": 35.71214,
+      "longitude": 129.31815,
+      "elevation": 73.0,
+      "type": "SA"
+    },
+    {
+      "stn": 830,
+      "name": "기계",
+      "latitude": 36.06887,
+      "longitude": 129.19957,
+      "elevation": 45.0,
+      "type": "SA"
+    },
+    {
+      "stn": 831,
+      "name": "석포",
+      "latitude": 37.04012,
+      "longitude": 128.99708,
+      "elevation": 663.0,
+      "type": "SA"
+    },
+    {
+      "stn": 832,
+      "name": "단북",
+      "latitude": 36.39066,
+      "longitude": 128.42855,
+      "elevation": 67.0,
+      "type": "SA"
+    },
+    {
+      "stn": 833,
+      "name": "은척",
+      "latitude": 36.53829,
+      "longitude": 128.04189,
+      "elevation": 175.0,
+      "type": "SA"
+    },
+    {
+      "stn": 834,
+      "name": "화서",
+      "latitude": 36.44122,
+      "longitude": 127.9442,
+      "elevation": 285.0,
+      "type": "SA"
+    },
+    {
+      "stn": 835,
+      "name": "봉화읍",
+      "latitude": 36.89316,
+      "longitude": 128.71601,
+      "elevation": 185.0,
+      "type": "SA"
+    },
+    {
+      "stn": 836,
+      "name": "현서",
+      "latitude": 36.27943,
+      "longitude": 128.89601,
+      "elevation": 316.0,
+      "type": "SA"
+    },
+    {
+      "stn": 837,
+      "name": "이산",
+      "latitude": 36.8268,
+      "longitude": 128.6429,
+      "elevation": 187.0,
+      "type": "SA"
+    },
+    {
+      "stn": 838,
+      "name": "동로",
+      "latitude": 36.79066,
+      "longitude": 128.27046,
+      "elevation": 452.0,
+      "type": "SA"
+    },
+    {
+      "stn": 839,
+      "name": "길안",
+      "latitude": 36.45834,
+      "longitude": 128.89544,
+      "elevation": 129.0,
+      "type": "SA"
+    },
+    {
+      "stn": 840,
+      "name": "하양",
+      "latitude": 35.9126,
+      "longitude": 128.8144,
+      "elevation": 71.0,
+      "type": "SA"
+    },
+    {
+      "stn": 841,
+      "name": "화북",
+      "latitude": 36.08494,
+      "longitude": 128.91106,
+      "elevation": 139.0,
+      "type": "SA"
+    },
+    {
+      "stn": 842,
+      "name": "산내",
+      "latitude": 35.7576,
+      "longitude": 129.011,
+      "elevation": 171.0,
+      "type": "SA"
+    },
+    {
+      "stn": 843,
+      "name": "금강송",
+      "latitude": 36.93611,
+      "longitude": 129.25013,
+      "elevation": 220.0,
+      "type": "SA"
+    },
+    {
+      "stn": 844,
+      "name": "영덕읍",
+      "latitude": 36.43551,
+      "longitude": 129.35859,
+      "elevation": 22.0,
+      "type": "SA"
+    },
+    {
+      "stn": 845,
+      "name": "대구북구",
+      "latitude": 35.90842,
+      "longitude": 128.59068,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 846,
+      "name": "대구서구",
+      "latitude": 35.86509,
+      "longitude": 128.53095,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 847,
+      "name": "소보",
+      "latitude": 36.27623,
+      "longitude": 128.46637,
+      "elevation": 70.0,
+      "type": "SA"
+    },
+    {
+      "stn": 848,
+      "name": "청도금천",
+      "latitude": 35.67916,
+      "longitude": 128.89534,
+      "elevation": 104.0,
+      "type": "SA"
+    },
+    {
+      "stn": 849,
+      "name": "지보",
+      "latitude": 36.54689,
+      "longitude": 128.3871,
+      "elevation": 85.0,
+      "type": "SA"
+    },
+    {
+      "stn": 850,
+      "name": "감포",
+      "latitude": 35.78471,
+      "longitude": 129.49062,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 851,
+      "name": "소곡",
+      "latitude": 37.05137,
+      "longitude": 129.35206,
+      "elevation": 80.0,
+      "type": "SA"
+    },
+    {
+      "stn": 852,
+      "name": "죽변",
+      "latitude": 37.0606,
+      "longitude": 129.426,
+      "elevation": 41.0,
+      "type": "SA"
+    },
+    {
+      "stn": 853,
+      "name": "팔공산",
+      "latitude": 36.01827,
+      "longitude": 128.62129,
+      "elevation": 568.0,
+      "type": "SA"
+    },
+    {
+      "stn": 854,
+      "name": "삼동",
+      "latitude": 35.49528,
+      "longitude": 129.13357,
+      "elevation": 167.0,
+      "type": "SA"
+    },
+    {
+      "stn": 855,
+      "name": "가파도",
+      "latitude": 33.1733,
+      "longitude": 126.26833,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 856,
+      "name": "광양백운산",
+      "latitude": 35.1018,
+      "longitude": 127.59815,
+      "elevation": 515.0,
+      "type": "SA"
+    },
+    {
+      "stn": 857,
+      "name": "완도읍",
+      "latitude": 34.29995,
+      "longitude": 126.71737,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 858,
+      "name": "지산",
+      "latitude": 34.42956,
+      "longitude": 126.17006,
+      "elevation": 37.0,
+      "type": "SA"
+    },
+    {
+      "stn": 859,
+      "name": "토함산",
+      "latitude": 35.7549,
+      "longitude": 129.36873,
+      "elevation": 475.0,
+      "type": "SA"
+    },
+    {
+      "stn": 860,
+      "name": "신암",
+      "latitude": 35.88515,
+      "longitude": 128.61903,
+      "elevation": 59.0,
+      "type": "SA"
+    },
+    {
+      "stn": 861,
+      "name": "제주김녕",
+      "latitude": 33.55563,
+      "longitude": 126.77295,
+      "elevation": 21.0,
+      "type": "SA"
+    },
+    {
+      "stn": 862,
+      "name": "송당",
+      "latitude": 33.47056,
+      "longitude": 126.77919,
+      "elevation": 197.0,
+      "type": "SA"
+    },
+    {
+      "stn": 863,
+      "name": "외도",
+      "latitude": 33.47688,
+      "longitude": 126.43165,
+      "elevation": 53.0,
+      "type": "SA"
+    },
+    {
+      "stn": 864,
+      "name": "완산",
+      "latitude": 35.82149,
+      "longitude": 127.15497,
+      "elevation": 55.0,
+      "type": "SA"
+    },
+    {
+      "stn": 865,
+      "name": "오등",
+      "latitude": 33.45766,
+      "longitude": 126.52202,
+      "elevation": 234.0,
+      "type": "SA"
+    },
+    {
+      "stn": 867,
+      "name": "삼각봉",
+      "latitude": 33.37694,
+      "longitude": 126.53049,
+      "elevation": 1503.0,
+      "type": "SA"
+    },
+    {
+      "stn": 868,
+      "name": "사제비",
+      "latitude": 33.37598,
+      "longitude": 126.49802,
+      "elevation": 1398.0,
+      "type": "SA"
+    },
+    {
+      "stn": 869,
+      "name": "영실",
+      "latitude": 33.34832,
+      "longitude": 126.4964,
+      "elevation": 1260.0,
+      "type": "SA"
+    },
+    {
+      "stn": 870,
+      "name": "진달래밭",
+      "latitude": 33.36978,
+      "longitude": 126.55571,
+      "elevation": 1489.0,
+      "type": "SA"
+    },
+    {
+      "stn": 871,
+      "name": "윗세오름",
+      "latitude": 33.3623,
+      "longitude": 126.51811,
+      "elevation": 1676.0,
+      "type": "SA"
+    },
+    {
+      "stn": 872,
+      "name": "지리산",
+      "latitude": 35.31924,
+      "longitude": 127.75642,
+      "elevation": 869.0,
+      "type": "SA"
+    },
+    {
+      "stn": 874,
+      "name": "동송",
+      "latitude": 38.14163,
+      "longitude": 127.21965,
+      "elevation": 163.0,
+      "type": "SA"
+    },
+    {
+      "stn": 875,
+      "name": "설악산",
+      "latitude": 38.1211,
+      "longitude": 128.4606,
+      "elevation": 1596.0,
+      "type": "SA"
+    },
+    {
+      "stn": 876,
+      "name": "삼척",
+      "latitude": 37.45003,
+      "longitude": 129.16214,
+      "elevation": 57.0,
+      "type": "SA"
+    },
+    {
+      "stn": 877,
+      "name": "문막",
+      "latitude": 37.31339,
+      "longitude": 127.80486,
+      "elevation": 59.0,
+      "type": "SA"
+    },
+    {
+      "stn": 878,
+      "name": "도계",
+      "latitude": 37.22379,
+      "longitude": 129.09609,
+      "elevation": 817.0,
+      "type": "SA"
+    },
+    {
+      "stn": 881,
+      "name": "새만금",
+      "latitude": 35.72945,
+      "longitude": 126.52885,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 882,
+      "name": "상무대",
+      "latitude": 35.25255,
+      "longitude": 126.60526,
+      "elevation": 121.0,
+      "type": "SA"
+    },
+    {
+      "stn": 883,
+      "name": "새별오름",
+      "latitude": 33.36233,
+      "longitude": 126.35989,
+      "elevation": 435.0,
+      "type": "SA"
+    },
+    {
+      "stn": 885,
+      "name": "한남",
+      "latitude": 33.33143,
+      "longitude": 126.67846,
+      "elevation": 244.0,
+      "type": "SA"
+    },
+    {
+      "stn": 886,
+      "name": "군산산단",
+      "latitude": 35.95048,
+      "longitude": 126.59117,
+      "elevation": 6.0,
+      "type": "SA"
+    },
+    {
+      "stn": 888,
+      "name": "청남대",
+      "latitude": 36.46267,
+      "longitude": 127.49074,
+      "elevation": 97.0,
+      "type": "SA"
+    },
+    {
+      "stn": 889,
+      "name": "현충원",
+      "latitude": 37.50036,
+      "longitude": 126.97652,
+      "elevation": 16.0,
+      "type": "SA"
+    },
+    {
+      "stn": 890,
+      "name": "제주가시리",
+      "latitude": 33.38535,
+      "longitude": 126.73362,
+      "elevation": 275.0,
+      "type": "SA"
+    },
+    {
+      "stn": 892,
+      "name": "성산수산",
+      "latitude": 33.45011,
+      "longitude": 126.85127,
+      "elevation": 102.0,
+      "type": "SA"
+    },
+    {
+      "stn": 893,
+      "name": "애월",
+      "latitude": 33.46592,
+      "longitude": 126.32745,
+      "elevation": 5.0,
+      "type": "SA"
+    },
+    {
+      "stn": 898,
+      "name": "장생포",
+      "latitude": 35.50482,
+      "longitude": 129.386,
+      "elevation": 2.0,
+      "type": "SA"
+    },
+    {
+      "stn": 899,
+      "name": "마산회원",
+      "latitude": 35.22354,
+      "longitude": 128.58215,
+      "elevation": 33.0,
+      "type": "SA"
+    },
+    {
+      "stn": 900,
+      "name": "두서",
+      "latitude": 35.62027,
+      "longitude": 129.14356,
+      "elevation": 117.0,
+      "type": "SA"
+    },
+    {
+      "stn": 901,
+      "name": "울기",
+      "latitude": 35.48678,
+      "longitude": 129.43531,
+      "elevation": 68.0,
+      "type": "SA"
+    },
+    {
+      "stn": 902,
+      "name": "시천",
+      "latitude": 35.24229,
+      "longitude": 127.81897,
+      "elevation": 137.0,
+      "type": "SA"
+    },
+    {
+      "stn": 903,
+      "name": "도천",
+      "latitude": 35.40387,
+      "longitude": 128.51486,
+      "elevation": 15.0,
+      "type": "SA"
+    },
+    {
+      "stn": 904,
+      "name": "사상",
+      "latitude": 35.16944,
+      "longitude": 128.97505,
+      "elevation": 1.0,
+      "type": "SA"
+    },
+    {
+      "stn": 905,
+      "name": "양산상북",
+      "latitude": 35.4414,
+      "longitude": 129.04288,
+      "elevation": 84.0,
+      "type": "SA"
+    },
+    {
+      "stn": 906,
+      "name": "화개",
+      "latitude": 35.23236,
+      "longitude": 127.64269,
+      "elevation": 90.0,
+      "type": "SA"
+    },
+    {
+      "stn": 907,
+      "name": "삼천포",
+      "latitude": 34.93211,
+      "longitude": 128.06313,
+      "elevation": 29.0,
+      "type": "SA"
+    },
+    {
+      "stn": 908,
+      "name": "진해",
+      "latitude": 35.11221,
+      "longitude": 128.7537,
+      "elevation": 12.0,
+      "type": "SA"
+    },
+    {
+      "stn": 909,
+      "name": "서이말",
+      "latitude": 34.78774,
+      "longitude": 128.73825,
+      "elevation": 110.0,
+      "type": "SA"
+    },
+    {
+      "stn": 910,
+      "name": "영도",
+      "latitude": 35.06609,
+      "longitude": 129.07421,
+      "elevation": 139.0,
+      "type": "SA"
+    },
+    {
+      "stn": 911,
+      "name": "매물도",
+      "latitude": 34.64893,
+      "longitude": 128.57714,
+      "elevation": 69.0,
+      "type": "SA"
+    },
+    {
+      "stn": 912,
+      "name": "백천",
+      "latitude": 35.52627,
+      "longitude": 127.77836,
+      "elevation": 140.0,
+      "type": "SA"
+    },
+    {
+      "stn": 913,
+      "name": "상주면",
+      "latitude": 34.7238,
+      "longitude": 127.98155,
+      "elevation": 20.0,
+      "type": "SA"
+    },
+    {
+      "stn": 914,
+      "name": "서하",
+      "latitude": 35.63763,
+      "longitude": 127.71556,
+      "elevation": 354.0,
+      "type": "SA"
+    },
+    {
+      "stn": 915,
+      "name": "삼가",
+      "latitude": 35.41353,
+      "longitude": 128.10178,
+      "elevation": 85.0,
+      "type": "SA"
+    },
+    {
+      "stn": 916,
+      "name": "단성",
+      "latitude": 35.31111,
+      "longitude": 127.96696,
+      "elevation": 55.0,
+      "type": "SA"
+    },
+    {
+      "stn": 917,
+      "name": "사천",
+      "latitude": 35.03694,
+      "longitude": 128.06768,
+      "elevation": 26.0,
+      "type": "SA"
+    },
+    {
+      "stn": 918,
+      "name": "고성",
+      "latitude": 34.99052,
+      "longitude": 128.33089,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 919,
+      "name": "창녕",
+      "latitude": 35.55142,
+      "longitude": 128.47669,
+      "elevation": 30.0,
+      "type": "SA"
+    },
+    {
+      "stn": 920,
+      "name": "함안",
+      "latitude": 35.29613,
+      "longitude": 128.39942,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 921,
+      "name": "가덕도",
+      "latitude": 34.99308,
+      "longitude": 128.83141,
+      "elevation": 76.0,
+      "type": "SA"
+    },
+    {
+      "stn": 922,
+      "name": "단장",
+      "latitude": 35.48645,
+      "longitude": 128.92911,
+      "elevation": 138.0,
+      "type": "SA"
+    },
+    {
+      "stn": 923,
+      "name": "기장",
+      "latitude": 35.27505,
+      "longitude": 129.25113,
+      "elevation": 66.0,
+      "type": "SA"
+    },
+    {
+      "stn": 924,
+      "name": "간절곶",
+      "latitude": 35.35866,
+      "longitude": 129.36028,
+      "elevation": 22.0,
+      "type": "SA"
+    },
+    {
+      "stn": 925,
+      "name": "생림",
+      "latitude": 35.37435,
+      "longitude": 128.82299,
+      "elevation": 9.0,
+      "type": "SA"
+    },
+    {
+      "stn": 926,
+      "name": "진북",
+      "latitude": 35.12624,
+      "longitude": 128.47483,
+      "elevation": 13.0,
+      "type": "SA"
+    },
+    {
+      "stn": 927,
+      "name": "송백",
+      "latitude": 35.58197,
+      "longitude": 128.88365,
+      "elevation": 127.0,
+      "type": "SA"
+    },
+    {
+      "stn": 929,
+      "name": "개천",
+      "latitude": 35.11369,
+      "longitude": 128.30701,
+      "elevation": 130.0,
+      "type": "SA"
+    },
+    {
+      "stn": 930,
+      "name": "사량도",
+      "latitude": 34.80992,
+      "longitude": 128.23814,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 931,
+      "name": "욕지도",
+      "latitude": 34.6223,
+      "longitude": 128.27351,
+      "elevation": 74.0,
+      "type": "SA"
+    },
+    {
+      "stn": 932,
+      "name": "하동",
+      "latitude": 35.06058,
+      "longitude": 127.76664,
+      "elevation": 4.0,
+      "type": "SA"
+    },
+    {
+      "stn": 933,
+      "name": "금남",
+      "latitude": 34.99676,
+      "longitude": 127.83238,
+      "elevation": 32.0,
+      "type": "SA"
+    },
+    {
+      "stn": 934,
+      "name": "수곡",
+      "latitude": 35.2214,
+      "longitude": 127.92848,
+      "elevation": 83.0,
+      "type": "SA"
+    },
+    {
+      "stn": 935,
+      "name": "청덕",
+      "latitude": 35.56979,
+      "longitude": 128.34114,
+      "elevation": 24.0,
+      "type": "SA"
+    },
+    {
+      "stn": 936,
+      "name": "신포",
+      "latitude": 35.33263,
+      "longitude": 128.2023,
+      "elevation": 61.0,
+      "type": "SA"
+    },
+    {
+      "stn": 937,
+      "name": "해운대",
+      "latitude": 35.17721,
+      "longitude": 129.16068,
+      "elevation": 82.0,
+      "type": "SA"
+    },
+    {
+      "stn": 938,
+      "name": "부산진",
+      "latitude": 35.15888,
+      "longitude": 129.01929,
+      "elevation": 114.0,
+      "type": "SA"
+    },
+    {
+      "stn": 939,
+      "name": "금정구",
+      "latitude": 35.2932,
+      "longitude": 129.10348,
+      "elevation": 49.0,
+      "type": "SA"
+    },
+    {
+      "stn": 940,
+      "name": "동래",
+      "latitude": 35.20914,
+      "longitude": 129.09013,
+      "elevation": 70.0,
+      "type": "SA"
+    },
+    {
+      "stn": 941,
+      "name": "북구",
+      "latitude": 35.21304,
+      "longitude": 129.00258,
+      "elevation": 7.0,
+      "type": "SA"
+    },
+    {
+      "stn": 942,
+      "name": "부산남구",
+      "latitude": 35.11863,
+      "longitude": 129.08841,
+      "elevation": 124.0,
+      "type": "SA"
+    },
+    {
+      "stn": 943,
+      "name": "매곡",
+      "latitude": 35.66706,
+      "longitude": 129.37502,
+      "elevation": 460.0,
+      "type": "SA"
+    },
+    {
+      "stn": 944,
+      "name": "길곡",
+      "latitude": 35.38516,
+      "longitude": 128.57005,
+      "elevation": 10.0,
+      "type": "SA"
+    },
+    {
+      "stn": 945,
+      "name": "대병",
+      "latitude": 35.53452,
+      "longitude": 127.9901,
+      "elevation": 231.0,
+      "type": "SA"
+    },
+    {
+      "stn": 946,
+      "name": "북상",
+      "latitude": 35.78,
+      "longitude": 127.81826,
+      "elevation": 324.0,
+      "type": "SA"
+    },
+    {
+      "stn": 947,
+      "name": "명사",
+      "latitude": 34.72193,
+      "longitude": 128.5908,
+      "elevation": 31.0,
+      "type": "SA"
+    },
+    {
+      "stn": 948,
+      "name": "삼장",
+      "latitude": 35.31074,
+      "longitude": 127.83448,
+      "elevation": 140.0,
+      "type": "SA"
+    },
+    {
+      "stn": 949,
+      "name": "정자",
+      "latitude": 35.6375,
+      "longitude": 129.4412,
+      "elevation": 8.0,
+      "type": "SA"
+    },
+    {
+      "stn": 950,
+      "name": "사하",
+      "latitude": 35.09006,
+      "longitude": 128.98393,
+      "elevation": 139.0,
+      "type": "SA"
+    },
+    {
+      "stn": 951,
+      "name": "내장산",
+      "latitude": 35.50869,
+      "longitude": 126.90733,
+      "elevation": 106.0,
+      "type": "SA"
+    },
+    {
+      "stn": 953,
+      "name": "장목",
+      "latitude": 34.99839,
+      "longitude": 128.67977,
+      "elevation": 31.0,
+      "type": "SA"
+    },
+    {
+      "stn": 954,
+      "name": "온산",
+      "latitude": 35.43103,
+      "longitude": 129.36011,
+      "elevation": 54.0,
+      "type": "SA"
+    },
+    {
+      "stn": 964,
+      "name": "마량",
+      "latitude": 34.45902,
+      "longitude": 126.81574,
+      "elevation": 50.0,
+      "type": "SA"
+    },
+    {
+      "stn": 965,
+      "name": "한라산남벽",
+      "latitude": 33.35237,
+      "longitude": 126.53303,
+      "elevation": 1576.0,
+      "type": "SA"
+    },
+    {
+      "stn": 966,
+      "name": "풍도",
+      "latitude": 37.1161,
+      "longitude": 126.3856,
+      "elevation": 38.0,
+      "type": "SA"
+    },
+    {
+      "stn": 967,
+      "name": "도리도",
+      "latitude": 37.1189,
+      "longitude": 126.6128,
+      "elevation": 70.0,
+      "type": "SA"
+    },
+    {
+      "stn": 970,
+      "name": "철원장흥",
+      "latitude": 38.2016,
+      "longitude": 127.25024,
+      "elevation": 179.0,
+      "type": "SA"
+    },
+    {
+      "stn": 972,
+      "name": "안동옥동",
+      "latitude": 36.54983,
+      "longitude": 128.6834,
+      "elevation": 89.0,
+      "type": "SA"
+    },
+    {
+      "stn": 973,
+      "name": "화순능주",
+      "latitude": 35.0233,
+      "longitude": 126.94961,
+      "elevation": 40.0,
+      "type": "SA"
+    },
+    {
+      "stn": 974,
+      "name": "대곡",
+      "latitude": 35.24434,
+      "longitude": 128.15605,
+      "elevation": 18.0,
+      "type": "SA"
+    },
+    {
+      "stn": 977,
+      "name": "오창가곡",
+      "latitude": 36.72455,
+      "longitude": 127.46688,
+      "elevation": 40.0,
+      "type": "SA"
+    },
+    {
+      "stn": 978,
+      "name": "춘천신북",
+      "latitude": 37.95461,
+      "longitude": 127.77626,
+      "elevation": 165.0,
+      "type": "SA"
+    },
+    {
+      "stn": 980,
+      "name": "강정",
+      "latitude": 33.25992,
+      "longitude": 126.48917,
+      "elevation": 135.0,
+      "type": "SA"
+    },
+    {
+      "stn": 989,
+      "name": "안덕화순",
+      "latitude": 33.25792,
+      "longitude": 126.32992,
+      "elevation": 91.0,
+      "type": "SA"
+    },
+    {
+      "stn": 990,
+      "name": "낙천",
+      "latitude": 33.31822,
+      "longitude": 126.2305,
+      "elevation": 78.0,
+      "type": "SA"
+    },
+    {
+      "stn": 991,
+      "name": "옥포",
+      "latitude": 35.80279,
+      "longitude": 128.44562,
+      "elevation": 28.0,
+      "type": "SA"
+    },
+    {
+      "stn": 992,
+      "name": "하빈",
+      "latitude": 35.9062,
+      "longitude": 128.4464,
+      "elevation": 36.0,
+      "type": "SA"
+    },
+    {
+      "stn": 993,
+      "name": "제주금악",
+      "latitude": 33.34225,
+      "longitude": 126.30985,
+      "elevation": 279.0,
+      "type": "SA"
+    },
+    {
+      "stn": 994,
+      "name": "심포",
+      "latitude": 35.85446,
+      "longitude": 126.64211,
+      "elevation": 3.0,
+      "type": "SA"
+    },
+    {
+      "stn": 995,
+      "name": "오천",
+      "latitude": 35.9286,
+      "longitude": 129.38223,
+      "elevation": 80.0,
+      "type": "SA"
+    },
+    {
+      "stn": 996,
+      "name": "화동",
+      "latitude": 36.37207,
+      "longitude": 127.89492,
+      "elevation": 360.0,
+      "type": "SA"
+    },
+    {
+      "stn": 997,
+      "name": "삼척흥전",
+      "latitude": 37.21503,
+      "longitude": 129.04318,
+      "elevation": 335.0,
+      "type": "SA"
+    }
+  ]
+}

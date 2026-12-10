@@ -1,0 +1,103 @@
+{
+  "version": "5.61",
+  "createdAt": "2026-12-04T01:28:40.811743+00:00",
+  "status": "passed",
+  "totalTests": 83,
+  "totalPassed": 83,
+  "totalFailed": 0,
+  "suites": [
+    {
+      "name": "기준 표 순수 계산",
+      "file": "v5.61-aim-unit.tap",
+      "tests": 28,
+      "pass": 28,
+      "fail": 0
+    },
+    {
+      "name": "실제 함수·가상 DOM 연결",
+      "file": "v5.61-aim-client.tap",
+      "tests": 19,
+      "pass": 19,
+      "fail": 0
+    },
+    {
+      "name": "기상청 실황 클라이언트 회귀",
+      "file": "v5.61-weather-client.tap",
+      "tests": 20,
+      "pass": 20,
+      "fail": 0
+    },
+    {
+      "name": "배경 좌표 변환 회귀",
+      "file": "v5.61-transforms.json",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0
+    }
+  ],
+  "syntaxChecks": {
+    "command": "node --check",
+    "files": [
+      "aim-reference.js",
+      "ui.js",
+      "physics.js",
+      "sw.js"
+    ],
+    "passed": true
+  },
+  "actualFlightFunctionSourceUnchangedFromV559": {
+    "fireArrow": "9d243668f0363e8749fac9300f6091efdb208e800604737a915ab8440fd086f8",
+    "animate": "190eb83b0059354933a5c1865fd71aa09c86b2bf2bdff8d289e8463c774344fd"
+  },
+  "unchangedFromV559": [
+    "api/config.js",
+    "api/weather.js",
+    "background-transform.js",
+    "default-background-front.svg",
+    "default-background-side.svg",
+    "default-background-target.svg",
+    "default-background-top.svg",
+    "icon-192-v316.png",
+    "icon-192.png",
+    "icon-512-v316.png",
+    "icon-512.png",
+    "server/weather/kma-bundle.js",
+    "server/weather/kma.js",
+    "weather-services.js"
+  ],
+  "versionAndModuleLoadChecksPassed": true,
+  "sourceSha256": {
+    "aim-reference.js": "926a3e3e8d759980426a7627f09bfd950e4a7e43660b0c3c81021ddba670d726",
+    "ui.js": "a44ea24b8c00747512828ad90d17e7726260bbd16abe3837291a9141c4da7b10",
+    "physics.js": "c2243d596abe01fa48075f3a2ca6875d452134d37aadff4005ec4763df890a9c",
+    "index.html": "b593325e4e89bef183c106dead219a3b57538604bb6bb860a880f95ddeada0ab",
+    "style.css": "820918b18f100bc926f4d9e4454c746987011615fc4879c58dd8dd7ed2f69fa4",
+    "sw.js": "7bcf88a8b5997f461ec512c7e5df8be7f42a42879f323eb84a5489eb9ce9b632",
+    "manifest.json": "b645198c5b3c30ab20e5fc8a26250c18b1c207436d62a1f48a9ab7bc10990fc6",
+    "weather-services.js": "a5b20c515f66cb6ef431ccc2e27eb04a0c1477c97a92f98953b4ae5df6e3a582",
+    "background-transform.js": "3acb9820317f496526d81cb8ade4174f41fa487f61cb0f31482ba6054980d310",
+    "verification/aim-reference-unit.cjs": "d2d17ef5273889f64784231b82db3c393124162834e817ede9445cb6fa3a0f64",
+    "verification/aim-reference-client.cjs": "7e2c080fa31156c4763170e50d90e8df5a2f5b823f8c0d8c42c8adb7a4dfd1e4",
+    "README-v5.61.md": "91171f702053b84b15a039a0113940021d5da9f0d3f34d40c8fd684bf76fe536",
+    "verification/README-v5.61.md": "97bde57188bf3d3d1da7bd4ccee08d3ff029cb5ac7aef7615d63c2c2a45397ef",
+    "TODO.md": "4cd7e6bf7793d0baca52cf7a3d130504adb371b6dade9fcfc3590121b33df469",
+    "VERCEL-API-설정안내.md": "2b1de15e5e1e8e1acbac78d609f8bb228b71216b8d90b51355e375863b3f59b9"
+  },
+  "verificationScope": {
+    "actualPhysicsFunctionsWithMockDOMAndCanvas": true,
+    "realAnimationCenterHitScenarios": 3,
+    "centerResidualLimitMeters": 0.031,
+    "realBrowserVisualInspection": false,
+    "androidIosDevices": false,
+    "realArcheryFieldValidation": false,
+    "realKmaKeys": false,
+    "githubPush": false,
+    "vercelDeployment": false
+  },
+  "notes": [
+    "실제 발시 관중 검사는 내부 관중 해를 테스트에서 명시 적용한 경우이며 자동 표보기가 입력 각도를 바꾸는 것은 아니다.",
+    "순수 계산28개와 기존 날씨20개·변환16개는 이번 작업에서 이미 통과한 기록을 재사용했다. 마지막 추천 UI 수정 후 클라이언트19개를 재검사했다.",
+    "과녁 밖 좌표는 허용하되 실제 활·화살의 현장 관중을 보장하지 않는 보조 모델이다.",
+    "기준 표는 브라우저 별도 저장이며 기존 활터 프로필 백업에는 포함하지 않는다."
+  ]
+}

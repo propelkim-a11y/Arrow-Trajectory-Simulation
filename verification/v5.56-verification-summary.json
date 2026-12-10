@@ -1,0 +1,84 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "totalChecks": 179,
+  "suites": [
+    {
+      "report": "kma-auth-diagnostics-report.json",
+      "count": 28,
+      "pass": true
+    },
+    {
+      "report": "weather-client-report.json",
+      "count": 18,
+      "pass": true
+    },
+    {
+      "report": "personal-kma-client-report.json",
+      "count": 28,
+      "pass": true
+    },
+    {
+      "report": "weather-api-report.json",
+      "count": 11,
+      "pass": true
+    },
+    {
+      "report": "kma-personal-api-report.json",
+      "count": 35,
+      "pass": true
+    },
+    {
+      "report": "kma-timeout-report.json",
+      "count": 11,
+      "pass": true
+    },
+    {
+      "report": "kma-slow-response-report.json",
+      "count": 2,
+      "pass": true
+    },
+    {
+      "report": "kma-unit.tap",
+      "count": 30,
+      "pass": true
+    },
+    {
+      "report": "transforms.cjs stdout",
+      "count": 16,
+      "pass": true,
+      "maxError": 2.842170943040401e-14
+    }
+  ],
+  "mode": "Mock upstream + Node VM + actual loopback HTTP; timed success/regression checks; no real personal credentials",
+  "sourceSha256": {
+    "server/weather/kma.js": "61c7d224f9595c2c122602043275d523ac19e5fffc6bee136a4dfe1953ab6087",
+    "api/weather.js": "170840228a2b748861c423200ee78b3ad9f12f85b3b75720af5435fd062614ae",
+    "ui.js": "669950766eb8d3f35af480abdfbb8518a2e1ac56b99c1703a2b5d3af7cb98a85",
+    "index.html": "6449294016e4ef396770a8efb1199408801428ed41c71bca851afa351cd73fbc",
+    "sw.js": "3470c93264f69f9568536befa9abe0cf2275a1fabf79c851597cdcc0182a3805",
+    "manifest.json": "d29967a2f3ac411dfaf9147b98f7aa503c1252f94f3326b9a4af1f5c5804af3c",
+    "style.css": "7b3382e59e8a8cb142458addbf946abe9327a0e0032397b5cc321973469520e2",
+    "physics.js": "aa98f6c45cc433f90fca609e28d44f16bc0e01399f6ac1bd10984e1ba1313249",
+    "background-transform.js": "3acb9820317f496526d81cb8ade4174f41fa487f61cb0f31482ba6054980d310",
+    "weather-services.js": "bf15b05c1b1b4d59b2e47a9ddfb00131d88f68d665cb215f6604a2a37acfe620",
+    "api/config.js": "358d7e5af4b56903adf647a7968c6062aed8830c18ed86df33bc413bbdd1434b",
+    "vercel.json": "a63e60a8fbe7ac8634d645a8f720ee28d9a095fe6645cd9c7f1daee24d5dcc7c"
+  },
+  "unchangedFrom555": [
+    "style.css",
+    "physics.js",
+    "background-transform.js",
+    "weather-services.js",
+    "api/config.js",
+    "vercel.json"
+  ],
+  "review": "Read-only review: diagnostic 22 lost in HTTP403 and non-auth HTTP hanging-body retry regression corrected; affected cases passed.",
+  "limitations": [
+    "실제 사용자 키 인증 미확인",
+    "실제 Vercel 배포 및 서버 IP 등록 상태 미확인",
+    "이번 버전 브라우저 UI·실기기 검사 없음"
+  ],
+  "liveKmaAuthentication": false,
+  "deployed": false
+}

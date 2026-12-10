@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: 01 baseline: measured pitch 15.5 calibrates a calm center hit and restores zero mark
+ok 1 - 01 baseline: measured pitch 15.5 calibrates a calm center hit and restores zero mark
+  ---
+  duration_ms: 6.086786
+  type: 'test'
+  ...
+# Subtest: 02 calibration speed follows measured pitch, not the saved personal sight point
+ok 2 - 02 calibration speed follows measured pitch, not the saved personal sight point
+  ---
+  duration_ms: 37.080531
+  type: 'test'
+  ...
+# Subtest: 03 calibration ignores existing wind and stores a cloned calm environment
+ok 3 - 03 calibration ignores existing wind and stores a cloned calm environment
+  ---
+  duration_ms: 13.956619
+  type: 'test'
+  ...
+# Subtest: 04 arbitrary personal Y/Z, including outside the board, restores the same baseline point
+ok 4 - 04 arbitrary personal Y/Z, including outside the board, restores the same baseline point
+  ---
+  duration_ms: 22.436099
+  type: 'test'
+  ...
+# Subtest: 05 current correction preserves the personal launch-versus-sight angle differences
+ok 5 - 05 current correction preserves the personal launch-versus-sight angle differences
+  ---
+  duration_ms: 68.549242
+  type: 'test'
+  ...
+# Subtest: 06 a 120 m range lowers the aim from the 145 m personal baseline
+ok 6 - 06 a 120 m range lowers the aim from the 145 m personal baseline
+  ---
+  duration_ms: 1.911872
+  type: 'test'
+  ...
+# Subtest: 07 a 170 m range raises the aim from the 145 m personal baseline
+ok 7 - 07 a 170 m range raises the aim from the 145 m personal baseline
+  ---
+  duration_ms: 3.488949
+  type: 'test'
+  ...
+# Subtest: 08 a target ground height of 6 m changes the mark and still centers the trajectory
+ok 8 - 08 a target ground height of 6 m changes the mark and still centers the trajectory
+  ---
+  duration_ms: 1.883666
+  type: 'test'
+  ...
+# Subtest: 09 crosswind +3/-3 moves the aim in opposite lateral directions
+ok 9 - 09 crosswind +3/-3 moves the aim in opposite lateral directions
+  ---
+  duration_ms: 3.635005
+  type: 'test'
+  ...
+# Subtest: 10 windX +3/-3 both change Y without imposing a monotonic lift-model assumption
+ok 10 - 10 windX +3/-3 both change Y without imposing a monotonic lift-model assumption
+  ---
+  duration_ms: 1.978003
+  type: 'test'
+  ...
+# Subtest: 11 every range/height/wind solution keeps reference speed and re-simulates within 0.03 m
+ok 11 - 11 every range/height/wind solution keeps reference speed and re-simulates within 0.03 m
+  ---
+  duration_ms: 11.638697
+  type: 'test'
+  ...
+# Subtest: 12 mixed wind needs simultaneous pitch/yaw correction, not a fixed-yaw vertical-only solve
+ok 12 - 12 mixed wind needs simultaneous pitch/yaw correction, not a fixed-yaw vertical-only solve
+  ---
+  duration_ms: 0.792496
+  type: 'test'
+  ...
+# Subtest: 13 a supplied firing-speed mismatch fails; a tolerance match never changes solved speed
+ok 13 - 13 a supplied firing-speed mismatch fails; a tolerance match never changes solved speed
+  ---
+  duration_ms: 0.524695
+  type: 'test'
+  ...
+# Subtest: 14 projected sight ray intersects the 15-degree board plane by independent vector geometry
+ok 14 - 14 projected sight ray intersects the 15-degree board plane by independent vector geometry
+  ---
+  duration_ms: 0.514461
+  type: 'test'
+  ...
+# Subtest: 15 sightAngles and projectSight invert each other, including outside-board personal points
+ok 15 - 15 sightAngles and projectSight invert each other, including outside-board personal points
+  ---
+  duration_ms: 0.331208
+  type: 'test'
+  ...
+# Subtest: 16 all public validated calculation entry points reject invalid environments
+ok 16 - 16 all public validated calculation entry points reject invalid environments
+  ---
+  duration_ms: 0.65881
+  type: 'test'
+  ...
+# Subtest: 17 non-finite angles/speeds, out-of-range calibration and invalid references fail safely
+ok 17 - 17 non-finite angles/speeds, out-of-range calibration and invalid references fail safely
+  ---
+  duration_ms: 0.312704
+  type: 'test'
+  ...
+# Subtest: 18 genuinely unreachable 10 m/s high ground returns null, not the last off-center plane hit
+ok 18 - 18 genuinely unreachable 10 m/s high ground returns null, not the last off-center plane hit
+  ---
+  duration_ms: 14.176298
+  type: 'test'
+  ...
+# Subtest: 19 extreme high ground is unreachable at reference speed and cannot produce a false aim
+ok 19 - 19 extreme high ground is unreachable at reference speed and cannot produce a false aim
+  ---
+  duration_ms: 5.991856
+  type: 'test'
+  ...
+# Subtest: 20 frozen environment/reference/identity and actual-firing-like extra fields remain untouched
+ok 20 - 20 frozen environment/reference/identity and actual-firing-like extra fields remain untouched
+  ---
+  duration_ms: 25.071266
+  type: 'test'
+  ...
+# Subtest: 21 eye height changes the reference sight key data and current marks, not calibrated speed
+ok 21 - 21 eye height changes the reference sight key data and current marks, not calibrated speed
+  ---
+  duration_ms: 25.064265
+  type: 'test'
+  ...
+# Subtest: 22 repeated calls are deterministic and fresh, and changed inputs do not leak stale outputs
+ok 22 - 22 repeated calls are deterministic and fresh, and changed inputs do not leak stale outputs
+  ---
+  duration_ms: 16.320784
+  type: 'test'
+  ...
+# Subtest: 23 boundary angles yield finite accepted data or explicit null, with repeatable results
+ok 23 - 23 boundary angles yield finite accepted data or explicit null, with repeatable results
+  ---
+  duration_ms: 15.323255
+  type: 'test'
+  ...
+# Subtest: 24 store clones input and returned nested data and persists under the public storage key
+ok 24 - 24 store clones input and returned nested data and persists under the public storage key
+  ---
+  duration_ms: 1.036217
+  type: 'test'
+  ...
+# Subtest: 25 store reloads a valid reference and safely ignores corrupt, invalid or blocked reads
+ok 25 - 25 store reloads a valid reference and safely ignores corrupt, invalid or blocked reads
+  ---
+  duration_ms: 0.607244
+  type: 'test'
+  ...
+# Subtest: 26 an invalid store set throws and retains both the previous valid memory and persisted data
+ok 26 - 26 an invalid store set throws and retains both the previous valid memory and persisted data
+  ---
+  duration_ms: 1.030974
+  type: 'test'
+  ...
+# Subtest: 27 blocked or unavailable set uses a cloned volatile reference and reports non-persistence
+ok 27 - 27 blocked or unavailable set uses a cloned volatile reference and reports non-persistence
+  ---
+  duration_ms: 0.557033
+  type: 'test'
+  ...
+# Subtest: 28 successful clear deletes storage; failed clear retains the valid reference and reload data
+ok 28 - 28 successful clear deletes storage; failed clear retains the valid reference and reload data
+  ---
+  duration_ms: 0.395778
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 456.631992

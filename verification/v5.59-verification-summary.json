@@ -1,0 +1,120 @@
+{
+  "version": "5.59",
+  "verified_at_utc": "2026-12-02T02:18:56.513178+00:00",
+  "pass": true,
+  "final_rerun": {
+    "tests": 159,
+    "passed": 159,
+    "failed": 0,
+    "suites": [
+      {
+        "name": "실황 서버30·클라이언트20·API핸들러5",
+        "file": "v5.59-observation-tests.tap",
+        "tests": 55,
+        "pass": 55,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      {
+        "name": "기존 기상청 모듈",
+        "file": "v5.59-legacy-kma.tap",
+        "tests": 30,
+        "pass": 30,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      {
+        "name": "날씨 클라이언트",
+        "file": "v5.59-weather-client.json",
+        "tests": 18,
+        "pass": 18,
+        "fail": 0
+      },
+      {
+        "name": "개인 키 클라이언트",
+        "file": "v5.59-personal-client.json",
+        "tests": 28,
+        "pass": 28,
+        "fail": 0
+      },
+      {
+        "name": "인증 진단",
+        "file": "v5.59-auth-diagnostics.json",
+        "tests": 28,
+        "pass": 28,
+        "fail": 0
+      }
+    ]
+  },
+  "earlier_checks_in_same_modification_not_in_total": [
+    {
+      "name": "개인 키 HTTP",
+      "tests": 35,
+      "pass": true
+    },
+    {
+      "name": "날씨 HTTP",
+      "tests": 11,
+      "pass": true
+    },
+    {
+      "name": "시간 초과 회귀",
+      "tests": 11,
+      "pass": true
+    },
+    {
+      "name": "실제 5초 지연 모의 상류 정상 응답",
+      "tests": 2,
+      "pass": true
+    },
+    {
+      "name": "배경 좌표 변환",
+      "tests": 16,
+      "pass": true
+    }
+  ],
+  "syntax_check": {
+    "command": "node --check",
+    "files": [
+      "ui.js",
+      "weather-services.js",
+      "api/weather.js",
+      "server/weather/kma.js",
+      "server/weather/kma-bundle.js",
+      "sw.js"
+    ],
+    "pass": true
+  },
+  "unchanged_vs_v558": [
+    "style.css",
+    "physics.js",
+    "background-transform.js"
+  ],
+  "boundaries": [
+    "기상청 응답은 모의 응답. 실제 개인/공용 키 인증 미검증",
+    "실제 Vercel 운영 배포·외부 호출 IP·권한·할당량 미검증",
+    "휴대전화 실기기·백그라운드·화면 복귀 UI 미검증",
+    "실제 키로 4.1 10분 발표본 및 정시 대체 응답 미검증",
+    "GitHub 푸시 및 Vercel 배포하지 않음",
+    "v5.59-auth-diagnostics.json의 version5.56은 검증 도입 버전, 대상 앱은5.59"
+  ],
+  "sha256": {
+    "api/config.js": "358d7e5af4b56903adf647a7968c6062aed8830c18ed86df33bc413bbdd1434b",
+    "api/weather.js": "52c3daf02436c849cb069a05c96e9fb6490f94cb55845afc3472b19de993b434",
+    "background-transform.js": "3acb9820317f496526d81cb8ade4174f41fa487f61cb0f31482ba6054980d310",
+    "index.html": "68376ae546229ad9d41c5d70591548caac3a28df8cf6d0f4993e3b733b2abadf",
+    "manifest.json": "3ed8d3fa0bbc3ed3a11b03d3b40cd0acd9a8f0921560452a34144bf4bc568e84",
+    "physics.js": "591bd683919db25140b0a5c36b8d49b0dcdb1d81055c9e92deaed0198442f52d",
+    "server/weather/kma-bundle.js": "54528905e7662ee6cd3e9caecd3bbf1f77f1f18af54ca807ba22bdaa0c751bf4",
+    "server/weather/kma.js": "b5e05a52b26e23acbcd8859522aec89d23a141f9f171ebf85bede0e32c397307",
+    "style.css": "7b3382e59e8a8cb142458addbf946abe9327a0e0032397b5cc321973469520e2",
+    "sw.js": "8901c1867450f100d27f7eed63d3c35c99ae6ec4d460bf98f5a159b84e479625",
+    "ui.js": "87784d45aa267523d984a50b3f46ad14244a018d563f5234ce518fd1e4cff0a6",
+    "vercel.json": "a63e60a8fbe7ac8634d645a8f720ee28d9a095fe6645cd9c7f1daee24d5dcc7c",
+    "weather-services.js": "a5b20c515f66cb6ef431ccc2e27eb04a0c1477c97a92f98953b4ae5df6e3a582"
+  }
+}

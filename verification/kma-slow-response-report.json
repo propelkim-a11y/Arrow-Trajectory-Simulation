@@ -1,0 +1,20 @@
+{
+  "version": "5.56",
+  "pass": true,
+  "tests": [
+    {
+      "name": "5초 뒤 정상 헤더가 도착해도 성공",
+      "pass": true,
+      "calls": 1,
+      "elapsedMs": 5005
+    },
+    {
+      "name": "헤더 2초+본문 3초 정상 응답 성공",
+      "pass": true,
+      "calls": 1,
+      "elapsedMs": 5004
+    }
+  ],
+  "externalResponses": "mocked; real 5-second timers",
+  "liveKmaAuthentication": false
+}

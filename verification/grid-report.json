@@ -1,0 +1,103 @@
+{
+  "version": "5.50",
+  "pass": true,
+  "checks": [
+    {
+      "view": "target",
+      "zoom": 0.25,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 135,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "target",
+      "zoom": 1,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 37,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "target",
+      "zoom": 8,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 10,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "side",
+      "zoom": 0.25,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 4,
+      "meterLabels": 11,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "side",
+      "zoom": 1,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 4,
+      "meterLabels": 20,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "side",
+      "zoom": 8,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 4,
+      "meterLabels": 20,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "top",
+      "zoom": 0.25,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 8,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "top",
+      "zoom": 1,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 15,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "top",
+      "zoom": 8,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 2,
+      "meterLabels": 21,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "front",
+      "zoom": 0.25,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 3,
+      "meterLabels": 8,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "front",
+      "zoom": 1,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 3,
+      "meterLabels": 21,
+      "backgroundDraws": 1
+    },
+    {
+      "view": "front",
+      "zoom": 8,
+      "whiteGridStrokes": 0,
+      "referenceStrokes": 3,
+      "meterLabels": 25,
+      "backgroundDraws": 1
+    }
+  ],
+  "errors": []
+}

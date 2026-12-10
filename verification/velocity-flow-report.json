@@ -1,0 +1,47 @@
+{
+  "version": "5.51",
+  "pass": true,
+  "checks": [
+    {
+      "name": "initial default angle does not request speed",
+      "pass": true
+    },
+    {
+      "name": "trusted manual angle input reveals speed",
+      "pass": true
+    },
+    {
+      "name": "apply speed fixes velocity and hides recommendation",
+      "pass": true
+    },
+    {
+      "name": "environment changes do not reveal or replace speed",
+      "pass": true
+    },
+    {
+      "name": "recommended launch-angle apply does not reopen speed",
+      "pass": true
+    },
+    {
+      "name": "restart retains applied velocity and hidden status",
+      "pass": true
+    },
+    {
+      "name": "range change preserves fixed speed and hidden status",
+      "pass": true
+    },
+    {
+      "name": "next manual angle entry reveals new speed",
+      "pass": true
+    },
+    {
+      "name": "pending recommendation survives restart",
+      "pass": true
+    },
+    {
+      "name": "cleared or incomplete angle waits for valid manual entry",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

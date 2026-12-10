@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "name": "default/target",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.5,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "default/side",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.49999999999994316,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "default/top",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.4999999999998863,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "default/front",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.5,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "photo/target",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.49999999999994316,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "photo/side",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.5,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "photo/top",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.5,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "photo/front",
+      "alignment": true,
+      "lockUnchanged": true,
+      "nudge": {
+        "dx": 0.49999999999994316,
+        "dy": 0
+      },
+      "zoomRange": [
+        0.25,
+        8
+      ],
+      "resize": true,
+      "flight": true
+    },
+    {
+      "name": "profile persistence",
+      "frontReload": true,
+      "allFourViews": true,
+      "explicitSaveOnly": true,
+      "newRangeDefaults": true
+    }
+  ],
+  "errors": [],
+  "maxAnchorError": 0.00042140014447187917,
+  "pass": true
+}
